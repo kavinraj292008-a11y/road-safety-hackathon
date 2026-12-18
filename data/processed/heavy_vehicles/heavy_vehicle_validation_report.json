@@ -1,0 +1,44 @@
+{
+  "S_scrb_table12": {
+    "rows_found": 8,
+    "categories": [
+      "Bus - Government",
+      "Bus - Private",
+      "Truck / Lorry",
+      "Car / Jeep / Taxi / Van / Tempo / LMV",
+      "Two wheelers",
+      "Auto rickshaw / Three wheelers",
+      "Others",
+      "TOTAL"
+    ],
+    "sum_equals_total": {
+      "accidents_2022": true,
+      "accidents_2023": true,
+      "deaths_2022": true,
+      "deaths_2023": true
+    },
+    "totals_equal_district_file": {
+      "accidents_2022": true,
+      "accidents_2023": true,
+      "deaths_2022": true,
+      "deaths_2023": true
+    }
+  },
+  "S_reported_vs_recomputed_pct_max_abs_diff": 0.0,
+  "M_row_sum_checks": {
+    "2025_all_rows_ok": true,
+    "2023_all_rows_ok": true,
+    "rows_2025": 18,
+    "rows_2023": 10
+  },
+  "M25_total_deaths": {
+    "tamil_nadu_sum_of_9_groups": 18503,
+    "tamil_nadu_total_in_report_annexure_29_concld": 18503,
+    "india_sum": 184769,
+    "india_total_in_report_text": 184769
+  },
+  "observation_2023_truck_column_equals_scrb": {
+    "morth_2023_truck_impacting_sum_5_groups": 2703,
+    "scrb_2023_truck_lorry_deaths": 2703
+  }
+}

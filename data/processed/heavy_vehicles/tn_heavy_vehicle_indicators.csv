@@ -1,0 +1,13 @@
+year,geography,indicator,value,share_of_all_deaths_pct,total_deaths_used,coverage_note
+2025,Tamil Nadu,share_of_truck_lorry_impact_deaths_that_were_pedestrians_cyclists_two_wheeler_riders,2191,83.31,2630,value = those deaths; percentage is of deaths with this vehicle as impacting vehicle
+2025,Tamil Nadu,share_of_bus_impact_deaths_that_were_pedestrians_cyclists_two_wheeler_riders,1265,81.25,1557,value = those deaths; percentage is of deaths with this vehicle as impacting vehicle
+2025,Tamil Nadu,deaths_where_truck_lorry_was_impacting_vehicle,2630,14.21,18503,complete 9 victim groups; formula = sum over victim groups of the Trucks/Lorries (or Buses) column
+2025,Tamil Nadu,deaths_where_bus_was_impacting_vehicle,1557,8.41,18503,complete 9 victim groups; formula = sum over victim groups of the Trucks/Lorries (or Buses) column
+2025,Tamil Nadu,truck_lorry_occupants_killed,271,1.46,18503,complete 9 victim groups; formula = sum over victim groups of the Trucks/Lorries (or Buses) column
+2025,Tamil Nadu,bus_occupants_killed,202,1.09,18503,complete 9 victim groups; formula = sum over victim groups of the Trucks/Lorries (or Buses) column
+2025,India (all States/UTs),share_of_truck_lorry_impact_deaths_that_were_pedestrians_cyclists_two_wheeler_riders,21400,62.26,34374,value = those deaths; percentage is of deaths with this vehicle as impacting vehicle
+2025,India (all States/UTs),share_of_bus_impact_deaths_that_were_pedestrians_cyclists_two_wheeler_riders,7151,61.56,11616,value = those deaths; percentage is of deaths with this vehicle as impacting vehicle
+2025,India (all States/UTs),deaths_where_truck_lorry_was_impacting_vehicle,34374,18.6,184769,complete 9 victim groups
+2025,India (all States/UTs),deaths_where_bus_was_impacting_vehicle,11616,6.29,184769,complete 9 victim groups
+2025,India (all States/UTs),truck_lorry_occupants_killed,9670,5.23,184769,complete 9 victim groups
+2025,India (all States/UTs),bus_occupants_killed,3519,1.9,184769,complete 9 victim groups
