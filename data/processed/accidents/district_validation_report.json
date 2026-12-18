@@ -1,0 +1,105 @@
+{
+  "source_file": "d23e7ba9-6a60-41db-b37b-62413cc72365 (1).csv",
+  "publisher_in_file": "not stated - confirm before citing",
+  "csv_districts": 38,
+  "boundary_districts": 37,
+  "csv_without_polygon": [
+    "MYILADUTHURAI"
+  ],
+  "polygons_without_csv_row": [],
+  "comparable_units": 37,
+  "sum_vs_total_row": {
+    "accidents_2021": {
+      "sum_of_districts": 55682.0,
+      "file_total_row": 55682.0,
+      "difference": 0.0
+    },
+    "deaths_2021": {
+      "sum_of_districts": 15384.0,
+      "file_total_row": 15384.0,
+      "difference": 0.0
+    },
+    "accidents_2022": {
+      "sum_of_districts": 64105.0,
+      "file_total_row": 64105.0,
+      "difference": 0.0
+    },
+    "deaths_2022": {
+      "sum_of_districts": 17884.0,
+      "file_total_row": 17884.0,
+      "difference": 0.0
+    },
+    "accidents_2023": {
+      "sum_of_districts": 67213.0,
+      "file_total_row": 67213.0,
+      "difference": 0.0
+    },
+    "deaths_2023": {
+      "sum_of_districts": 18347.0,
+      "file_total_row": 18347.0,
+      "difference": 0.0
+    }
+  },
+  "vs_MoRTH_2021": {
+    "accidents": {
+      "source": "MoRTH RA 2021 Table 5.2, PDF p.88 (2017-2021 row)",
+      "morth_2021": 55682,
+      "district_file": 55682.0,
+      "match": true
+    },
+    "deaths": {
+      "source": "MoRTH RA 2021 Table 5.6, PDF p.92",
+      "morth_2021": 15384,
+      "district_file": 15384.0,
+      "match": true
+    }
+  },
+  "vs_TN_report_2023": {
+    "state_total_2022_in_report": true,
+    "state_total_2023_in_report": true,
+    "top10_lists_compared": 20,
+    "top10_expected": 20,
+    "source": "TN Commissionerate of Transport & Road Safety, Road Accident Analysis 2023 (F), PDF p.5 and tables"
+  },
+  "negative_or_deaths_gt_accidents": 0,
+  "large_yoy_changes_check_cause": [
+    {
+      "district": "Chengalpattu",
+      "year": 2022,
+      "accidents": 3044.0,
+      "accidents_yoy_pct": 88.6
+    },
+    {
+      "district": "Chennai",
+      "year": 2022,
+      "accidents": 3453.0,
+      "accidents_yoy_pct": -31.4
+    },
+    {
+      "district": "Thiruvallur",
+      "year": 2022,
+      "accidents": 2595.0,
+      "accidents_yoy_pct": 103.7
+    }
+  ],
+  "state_summary_from_districts": [
+    {
+      "year": 2021,
+      "accidents": 55682.0,
+      "deaths": 15384.0,
+      "deaths_per_100": 27.63
+    },
+    {
+      "year": 2022,
+      "accidents": 64105.0,
+      "deaths": 17884.0,
+      "deaths_per_100": 27.9
+    },
+    {
+      "year": 2023,
+      "accidents": 67213.0,
+      "deaths": 18347.0,
+      "deaths_per_100": 27.3
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+# ---------- Raw and large data (too big for GitHub; keep locally) ----------
+data/raw/
+DATASETS/
+*.pbf
+*.osm.pbf
+*.kmz
+*.kml
+*.parquet
+*.nc
+*.zip
+
+# ---------- Large processed OSM outputs (roads alone is ~630 MB) ----------
+data/processed/osm/
+# Keep the small summary reports from the OSM run:
+!data/processed/osm/osm_extraction_summary.md
+!data/processed/osm/osm_extraction_summary.json
+!data/processed/osm/osm_validation_report.md
+!data/processed/osm/osm_validation_report.json
+
+# Note: small processed tables are kept on purpose:
+#   data/processed/accidents/  data/processed/blackspots/  data/geospatial/
+
+# ---------- Secrets ----------
+.env
+*.env
+!.env.example
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# ---------- Node / frontend ----------
+node_modules/
+frontend/dist/
+frontend/build/
+.vite/
+npm-debug.log*
+
+# ---------- Database ----------
+*.sqlite
+*.dump
+pgdata/
+
+# ---------- Editor and OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

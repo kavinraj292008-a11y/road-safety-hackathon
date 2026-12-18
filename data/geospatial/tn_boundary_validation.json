@@ -1,0 +1,175 @@
+{
+  "source": "Survey of India district boundaries (district_nwic.kmz)",
+  "districts": 37,
+  "crs": "EPSG:4326",
+  "invalid_before_repair": [
+    {
+      "district": "Thanjavur",
+      "reason": "Ring Self-intersection[79.1535953381067 10.5215978460882 0]"
+    },
+    {
+      "district": "Cuddalore",
+      "reason": "Ring Self-intersection[79.6945371949719 11.8596740238939 0]"
+    }
+  ],
+  "invalid_after_repair": 0,
+  "empty_geometries": 0,
+  "duplicate_dtcode": 0,
+  "duplicate_names": 0,
+  "bounds_lonlat": [
+    76.2333,
+    8.0768,
+    80.36,
+    13.5646
+  ],
+  "district_list": [
+    [
+      "568",
+      "Chennai"
+    ],
+    [
+      "569",
+      "Coimbatore"
+    ],
+    [
+      "570",
+      "Cuddalore"
+    ],
+    [
+      "571",
+      "Dharmapuri"
+    ],
+    [
+      "572",
+      "Dindigul"
+    ],
+    [
+      "573",
+      "Erode"
+    ],
+    [
+      "574",
+      "Kanchipuram"
+    ],
+    [
+      "575",
+      "Kanniyakumari"
+    ],
+    [
+      "576",
+      "Karur"
+    ],
+    [
+      "577",
+      "Krishnagiri"
+    ],
+    [
+      "578",
+      "Madurai"
+    ],
+    [
+      "579",
+      "Nagapattinam"
+    ],
+    [
+      "580",
+      "Namakkal"
+    ],
+    [
+      "581",
+      "Perambalur"
+    ],
+    [
+      "582",
+      "Pudukkottai"
+    ],
+    [
+      "583",
+      "Ramanathapuram"
+    ],
+    [
+      "584",
+      "Salem"
+    ],
+    [
+      "585",
+      "Sivaganga"
+    ],
+    [
+      "586",
+      "Thanjavur"
+    ],
+    [
+      "587",
+      "The Nilgiris"
+    ],
+    [
+      "588",
+      "Theni"
+    ],
+    [
+      "589",
+      "Thiruvallur"
+    ],
+    [
+      "590",
+      "Thiruvarur"
+    ],
+    [
+      "591",
+      "Tiruchirappalli"
+    ],
+    [
+      "592",
+      "Tirunelveli"
+    ],
+    [
+      "593",
+      "Tiruvannamalai"
+    ],
+    [
+      "594",
+      "Tuticorin"
+    ],
+    [
+      "595",
+      "Vellore"
+    ],
+    [
+      "596",
+      "Villupuram"
+    ],
+    [
+      "597",
+      "Virudhunagar"
+    ],
+    [
+      "610",
+      "Ariyalur"
+    ],
+    [
+      "634",
+      "Tiruppur"
+    ],
+    [
+      "729",
+      "Kallakurichi"
+    ],
+    [
+      "730",
+      "Chengalpattu"
+    ],
+    [
+      "731",
+      "Ranipet"
+    ],
+    [
+      "732",
+      "Tirupathur"
+    ],
+    [
+      "733",
+      "Tenkasi"
+    ]
+  ]
+}

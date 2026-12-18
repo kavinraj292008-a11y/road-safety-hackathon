@@ -1,0 +1,39 @@
+district_csv,district,boundary_name,dtcode,status
+ARIYALUR,Ariyalur,Ariyalur,610,matched
+CHENGALPATTU,Chengalpattu,Chengalpattu,730,matched
+CHENNAI CITY,Chennai,Chennai,568,matched
+COIMBATORE,Coimbatore,Coimbatore,569,matched
+CUDDALORE,Cuddalore,Cuddalore,570,matched
+DHARMAPURI,Dharmapuri,Dharmapuri,571,matched
+DINDIGUL,Dindigul,Dindigul,572,matched
+ERODE,Erode,Erode,573,matched
+KALLAKURICHI,Kallakurichi,Kallakurichi,729,matched
+KANCHEEPURAM,Kanchipuram,Kanchipuram,574,matched
+KANNIYAKUMARI,Kanniyakumari,Kanniyakumari,575,matched
+KARUR,Karur,Karur,576,matched
+KRISHNAGIRI,Krishnagiri,Krishnagiri,577,matched
+MADURAI,Madurai,Madurai,578,matched
+MYILADUTHURAI,Mayiladuthurai,,,NO POLYGON (district created after boundary file)
+NAGAPATTINAM,Nagapattinam,Nagapattinam,579,matched
+NAMAKKAL,Namakkal,Namakkal,580,matched
+PERAMBALUR,Perambalur,Perambalur,581,matched
+PUDUKKOTTAI,Pudukkottai,Pudukkottai,582,matched
+RAMANATHAPURAM,Ramanathapuram,Ramanathapuram,583,matched
+RANIPET,Ranipet,Ranipet,731,matched
+SALEM,Salem,Salem,584,matched
+SIVAGANGAI,Sivaganga,Sivaganga,585,matched
+TENKASI,Tenkasi,Tenkasi,733,matched
+THANJAVUR,Thanjavur,Thanjavur,586,matched
+THE NILGIRIS,The Nilgiris,The Nilgiris,587,matched
+THENI,Theni,Theni,588,matched
+THIRUVALLUR,Thiruvallur,Thiruvallur,589,matched
+THIRUVARUR,Thiruvarur,Thiruvarur,590,matched
+THOOTHUKUDI,Tuticorin,Tuticorin,594,matched
+TIRUCHIRAPALLI,Tiruchirappalli,Tiruchirappalli,591,matched
+TIRUNELVELI,Tirunelveli,Tirunelveli,592,matched
+TIRUPATHUR,Tirupathur,Tirupathur,732,matched
+TIRUPPUR,Tiruppur,Tiruppur,634,matched
+TIRUVANNAMALAI,Tiruvannamalai,Tiruvannamalai,593,matched
+VELLORE,Vellore,Vellore,595,matched
+VILLUPURAM,Villupuram,Villupuram,596,matched
+VIRUDHUNAGAR,Virudhunagar,Virudhunagar,597,matched

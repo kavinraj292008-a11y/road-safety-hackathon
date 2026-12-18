@@ -1,0 +1,74 @@
+{
+  "A_morth_annexure_2015": {
+    "rows": 100,
+    "codes_contiguous_TN001_to_TN100": true,
+    "row_sum_equals_total_for_all": true,
+    "districts_not_in_boundary_file": [],
+    "sum_total_fatalities": 3955,
+    "priority_counts": {
+      "1": 11,
+      "2": 8,
+      "3": 9,
+      "4": 20,
+      "5": 52
+    },
+    "priority_total_fatality_ranges": {
+      "1": [
+        103,
+        217
+      ],
+      "2": [
+        71,
+        92
+      ],
+      "3": [
+        46,
+        65
+      ],
+      "4": [
+        21,
+        40
+      ],
+      "5": [
+        11,
+        19
+      ]
+    },
+    "memo_page39_summary_vs_annexure": {
+      "memo": {
+        "2012": 63,
+        "2013": 60,
+        "repeated": 20,
+        "net": 103
+      },
+      "annexure_rows": {
+        "2012": 67,
+        "2013": 69,
+        "repeated": 36,
+        "net": 100
+      },
+      "reconciles": false,
+      "note": "The memo's own summary table (PDF p.39) and its Annexure I do not agree; both reported as published, cause unknown."
+    }
+  },
+  "B_tn_2011_list": {
+    "rows": 25,
+    "title_says": 25,
+    "sum_fatalities_2011": 1053,
+    "linked_to_morth_code": 25,
+    "not_linked": 0,
+    "multiset_of_2011_fatalities_equals_annexure": true,
+    "codes_linked_more_than_once": []
+  },
+  "C_additional_2014": {
+    "rows": 2,
+    "read_from": "rendered page image (OCR text garbled)"
+  },
+  "D_lok_sabha_2026": {
+    "states_parsed": 31,
+    "sum_parsed": 6358,
+    "answer_text_says_total": 6358,
+    "tamil_nadu": 958,
+    "total_row_in_annex": "6358"
+  }
+}
