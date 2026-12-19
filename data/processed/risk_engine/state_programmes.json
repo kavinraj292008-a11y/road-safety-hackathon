@@ -1,0 +1,30 @@
+[
+ {
+  "programme": "Protect pedestrians, cyclists and two-wheeler riders on routes shared with trucks and buses",
+  "scope": "Statewide (no district-level heavy-vehicle data)",
+  "evidence_level": "Documented",
+  "evidence": "In 2025, 83.3% of Tamil Nadu deaths with a truck/lorry as the impacting vehicle and 81.3% with a bus were pedestrians, cyclists or two-wheeler riders (India: 62.3% and 61.6%).",
+  "source": "MoRTH Road Accidents in India 2025, Annexure 29(a)-(i)"
+ },
+ {
+  "programme": "Truck/lorry safety: driver training and enforcement",
+  "scope": "Statewide",
+  "evidence_level": "Documented",
+  "evidence": "2023: 7556 accidents (+20.5% vs 2022) and 2703 deaths (+19.9%); 35.77 deaths per 100 accidents vs 27.3 for all vehicles.",
+  "source": "TN Road Accident Analysis 2023 (F), Table-12, p.19 (SCRB)"
+ },
+ {
+  "programme": "Government bus safety review",
+  "scope": "Statewide",
+  "evidence_level": "Documented",
+  "evidence": "2023: 41.16 deaths per 100 accidents for government buses vs 28.01 for private buses.",
+  "source": "TN Road Accident Analysis 2023 (F), Table-12, p.19"
+ },
+ {
+  "programme": "Two-wheeler helmet enforcement",
+  "scope": "Statewide",
+  "evidence_level": "Documented",
+  "evidence": "Two-wheelers account for 44.22% of deaths (2023). The report states these fatalities are due to non-wearing of helmets.",
+  "source": "TN Road Accident Analysis 2023 (F), pp.1 and 20"
+ }
+]

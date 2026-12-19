@@ -1,0 +1,55 @@
+{
+ "engine_version": "0.1",
+ "districts_ranked": 37,
+ "infrastructure_indicators_loaded": true,
+ "dimensions_weights": {
+  "fatality_burden": 0.3,
+  "severity_rate": 0.25,
+  "black_spot_history": 0.2,
+  "trend": 0.1,
+  "emergency_access_gap": 0.15
+ },
+ "dimension_data_available": {
+  "fatality_burden": 37,
+  "severity_rate": 37,
+  "black_spot_history": 37,
+  "trend": 34,
+  "emergency_access_gap": 37
+ },
+ "sensitivity_vs_default_weights": {
+  "equal_weights": {
+   "spearman_vs_default": 0.965,
+   "top10_overlap_with_default": 9
+  },
+  "outcomes_only": {
+   "spearman_vs_default": 0.879,
+   "top10_overlap_with_default": 10
+  },
+  "burden_heavy": {
+   "spearman_vs_default": 0.912,
+   "top10_overlap_with_default": 8
+  },
+  "severity_heavy": {
+   "spearman_vs_default": 0.84,
+   "top10_overlap_with_default": 8
+  },
+  "without_black_spots": {
+   "spearman_vs_default": 0.907,
+   "top10_overlap_with_default": 9
+  },
+  "without_trend": {
+   "spearman_vs_default": 0.97,
+   "top10_overlap_with_default": 10
+  }
+ },
+ "spots_scored": 100,
+ "spots_with_documented_causes_or_treatments": 24,
+ "rank_range_widest": {
+  "Perambalur": 20,
+  "Karur": 20,
+  "Ariyalur": 18,
+  "Chennai": 18,
+  "Salem": 17
+ },
+ "warnings": []
+}

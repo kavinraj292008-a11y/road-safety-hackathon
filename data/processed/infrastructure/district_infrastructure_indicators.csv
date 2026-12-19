@@ -1,0 +1,38 @@
+district,area_km2,major_road_km,secondary_road_km,major_road_km_per_100km2,hospitals_mapped,hospitals_emergency_tagged,pct_major_road_gt10km_from_hospital,pct_major_road_gt20km_from_hospital,clinics_mapped,fuel_stations_mapped,rest_areas_mapped,junction_features_mapped,bridge_segments_mapped,parking_hgv_tagged,note
+Pudukkottai,4683.81,572.23,710.37,12.22,94,1.0,8.7,0.0,81,26,0.0,14.0,946,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Ramanathapuram,4177.62,603.41,566.14,14.44,129,0.0,8.1,0.0,126,18,0.0,0.0,514,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Salem,5245.27,1036.18,707.57,19.75,366,4.0,0.0,0.0,213,128,0.0,23.0,836,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Sivaganga,4224.59,648.1,556.12,15.34,143,2.0,0.5,0.0,138,24,1.0,1.0,903,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Thanjavur,3421.92,782.42,672.77,22.86,271,3.0,0.0,0.0,256,61,0.0,27.0,1729,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+The Nilgiris,2575.22,220.1,261.34,8.55,67,0.0,2.2,0.0,54,22,0.0,36.0,154,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Theni,2874.28,445.21,266.06,15.49,153,0.0,0.3,0.0,139,17,0.0,2.0,1077,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Thiruvallur,3412.79,1272.01,515.33,37.27,183,15.0,2.3,0.0,163,111,5.0,107.0,1086,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Thiruvarur,2288.75,404.15,381.24,17.66,98,2.0,2.0,0.0,143,18,0.0,6.0,785,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Chennai,168.65,230.08,275.91,136.42,492,24.0,0.0,0.0,362,104,2.0,326.0,798,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Coimbatore,4746.64,1060.09,718.15,22.33,394,24.0,2.0,0.0,154,251,2.0,94.0,1529,1.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Cuddalore,3709.54,830.14,604.02,22.38,92,6.0,3.5,0.0,127,83,0.0,32.0,1193,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Dharmapuri,4502.86,539.82,536.07,11.99,87,1.0,1.3,0.0,66,52,0.0,2.0,432,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Dindigul,6061.82,1189.89,895.68,19.63,120,1.0,13.1,0.0,83,61,2.0,17.0,1606,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Erode,5779.84,823.41,548.77,14.25,369,3.0,4.1,0.0,181,63,1.0,11.0,632,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Kanchipuram,1720.5,583.39,180.98,33.91,87,2.0,1.4,0.0,105,62,6.0,51.0,827,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Kanniyakumari,1690.37,385.86,298.13,22.83,177,1.0,0.0,0.0,46,52,0.0,15.0,589,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Karur,2907.53,561.2,377.99,19.3,83,0.0,0.3,0.0,62,35,1.0,7.0,443,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Krishnagiri,5136.99,838.27,653.99,16.32,70,2.0,9.5,0.0,67,95,5.0,19.0,448,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Madurai,3716.15,1035.52,659.22,27.87,255,3.0,5.9,0.0,136,71,0.0,62.0,2680,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Nagapattinam (incl. Mayiladuthurai),2589.02,459.2,377.81,17.74,79,0.0,2.5,0.0,80,16,0.0,2.0,808,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Namakkal,3422.4,661.22,643.3,19.32,123,4.0,9.7,0.0,74,59,0.0,11.0,396,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Perambalur,1756.99,306.18,244.9,17.43,63,0.0,11.3,0.0,57,21,0.0,7.0,207,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Tiruchirappalli,4502.0,822.88,862.02,18.28,204,6.0,8.2,0.0,116,93,0.0,56.0,1394,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Tirunelveli,3897.02,748.68,348.5,19.21,247,4.0,0.0,0.0,166,93,0.0,10.0,1055,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Tiruvannamalai,6190.96,824.13,539.61,13.31,78,0.0,16.5,0.0,98,39,2.0,10.0,595,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Tuticorin,4771.93,776.41,544.97,16.27,201,2.0,4.0,0.0,162,112,0.0,12.0,880,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Vellore,2139.36,446.45,92.21,20.87,81,2.0,3.2,0.0,80,29,0.0,14.0,350,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Villupuram,3463.51,760.93,319.0,21.97,90,7.0,5.2,0.0,105,36,2.0,6.0,391,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Virudhunagar,4252.61,710.96,370.24,16.72,150,1.0,2.8,0.0,85,59,0.0,1.0,649,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Ariyalur,1939.26,339.02,227.69,17.48,33,0.0,9.7,0.0,37,9,0.0,5.0,243,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Tiruppur,5194.94,1214.07,650.72,23.37,124,2.0,5.1,0.0,109,82,4.0,22.0,1427,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Kallakurichi,3791.65,677.42,410.57,17.87,65,0.0,7.5,0.0,50,42,1.0,7.0,461,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Chengalpattu,2741.87,923.09,303.61,33.67,354,24.0,5.0,0.0,383,122,2.0,190.0,838,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Ranipet,1848.05,435.15,149.23,23.55,41,1.0,8.2,0.0,43,27,1.0,8.0,384,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Tirupathur,2088.56,466.67,97.47,22.34,91,0.0,8.6,0.0,99,22,0.0,2.0,327,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital
+Tenkasi,2811.59,405.28,327.3,14.41,112,0.0,0.0,0.0,92,20,0.0,6.0,236,0.0,OSM-derived; mapping completeness unknown; hospital access is straight-line to any mapped hospital

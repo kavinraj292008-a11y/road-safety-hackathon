@@ -1,0 +1,2607 @@
+[
+ {
+  "district": "Madurai",
+  "dtcode": 578,
+  "priority_rank": 1,
+  "priority_score": 78.0,
+  "priority_band": "High",
+  "rank_range_across_weightings": [
+   1,
+   3
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 94.6,
+   "severity_rate": 81.1,
+   "black_spot_history": 60.8,
+   "trend": 70.6,
+   "emergency_access_gap": 67.6
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    711,
+    810,
+    890
+   ],
+   "accidents_2021_2022_2023": [
+    2283,
+    2489,
+    2660
+   ],
+   "deaths_per_100_accidents_pooled": 32.44,
+   "rate_95_interval": [
+    31.16,
+    33.76
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 3,
+    "fatalities_in_legacy_district_2011_13": 44,
+    "fatalities_used_for_score": 44,
+    "allocated_pro_rata": false,
+    "legacy_district": "Madurai"
+   }
+  },
+  "explanation": "Ranked 1 of 37 (score 78.0; rank range across alternative weightings 1-3; High priority band, relative within Tamil Nadu). Main drivers: fatality burden (percentile 95: 804 deaths per year on average (2021-23)); crash severity (percentile 81: 32.4 deaths per 100 accidents (state 27.6; above state average beyond chance)); trend (percentile 71: deaths +25% from 2021 to 2023). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "3 MoRTH-listed spots in Madurai (2011-13) with 44 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   },
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "32.4 deaths per 100 accidents (95% interval 31.2-33.8) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "High",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   },
+   {
+    "intervention": "Corridor-focused heavy-vehicle enforcement and driver training",
+    "categories": [
+     "Heavy-vehicle safety training",
+     "Enforcement"
+    ],
+    "evidence_level": "Hypothesis",
+    "evidence": "Dense major-road network (27.9 km per 100 km2, top quartile) plus above-average severity. Statewide, trucks/lorries were the impacting vehicle in 14.2% of deaths in 2025.",
+    "source": "OpenStreetMap roads; MoRTH 2025 Annexure 29",
+    "confidence": "Low",
+    "caveat": "No district-level heavy-vehicle crash or traffic-count data exists. Road density is only a proxy for heavy-vehicle exposure."
+   }
+  ]
+ },
+ {
+  "district": "Chengalpattu",
+  "dtcode": 730,
+  "priority_rank": 2,
+  "priority_score": 76.9,
+  "priority_band": "High",
+  "rank_range_across_weightings": [
+   1,
+   8
+  ],
+  "confidence": {
+   "level": "Medium",
+   "score": 0.7,
+   "notes": "possible reporting break in 2022; trend not used; black spots recorded under a district that was later split"
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 89.2,
+   "severity_rate": 54.1,
+   "black_spot_history": 100.0,
+   "trend": null,
+   "emergency_access_gap": 59.5
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    472,
+    937,
+    936
+   ],
+   "accidents_2021_2022_2023": [
+    1614,
+    3044,
+    3402
+   ],
+   "deaths_per_100_accidents_pooled": 29.09,
+   "rate_95_interval": [
+    27.93,
+    30.3
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 15,
+    "fatalities_in_legacy_district_2011_13": 1175,
+    "fatalities_used_for_score": 865,
+    "allocated_pro_rata": true,
+    "legacy_district": "Kanchipuram"
+   }
+  },
+  "explanation": "Ranked 2 of 37 (score 76.9; rank range across alternative weightings 1-8; High priority band, relative within Tamil Nadu). Main drivers: black-spot history (percentile 100: 15 documented NH black spot(s) with 1175 fatalities in 2011-13 in the legacy Kanchipuram district; 865 allocated to this district pro rata to current deaths (assumption)); fatality burden (percentile 89: 782 deaths per year on average (2021-23)); emergency-care access gap (percentile 59: 5% of major-road length >10 km from a mapped hospital). Not used for this district: trend (data unavailable or unreliable). Confidence: Medium (notes: possible reporting break in 2022; trend not used; black spots recorded under a district that was later split). This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Emergency care access",
+     "Enforcement",
+     "Junction redesign",
+     "Signage and lighting",
+     "Speed management"
+    ],
+    "evidence_level": "Documented",
+    "evidence": "15 MoRTH-listed spots in Kanchipuram (2011-13) with 1175 fatalities; documented causes/treatments for 8 of them: Junction redesign (6 of 8), Speed management (6 of 8), Signage and lighting (5 of 8), Enforcement (3 of 8), Emergency care access (1 of 8). Plus 2 additional spot(s) listed from 2014 fatalities (21 fatalities).",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Low",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding. Recorded under a district that was later split: exact current district unknown."
+   },
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "29.1 deaths per 100 accidents (95% interval 27.9-30.3) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "Medium",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   },
+   {
+    "intervention": "Corridor-focused heavy-vehicle enforcement and driver training",
+    "categories": [
+     "Heavy-vehicle safety training",
+     "Enforcement"
+    ],
+    "evidence_level": "Hypothesis",
+    "evidence": "Dense major-road network (33.7 km per 100 km2, top quartile) plus above-average severity. Statewide, trucks/lorries were the impacting vehicle in 14.2% of deaths in 2025.",
+    "source": "OpenStreetMap roads; MoRTH 2025 Annexure 29",
+    "confidence": "Low",
+    "caveat": "No district-level heavy-vehicle crash or traffic-count data exists. Road density is only a proxy for heavy-vehicle exposure."
+   }
+  ]
+ },
+ {
+  "district": "Tiruchirappalli",
+  "dtcode": 591,
+  "priority_rank": 3,
+  "priority_score": 75.1,
+  "priority_band": "High",
+  "rank_range_across_weightings": [
+   1,
+   5
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 86.5,
+   "severity_rate": 70.3,
+   "black_spot_history": 81.1,
+   "trend": 38.2,
+   "emergency_access_gap": 77.0
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    643,
+    714,
+    720
+   ],
+   "accidents_2021_2022_2023": [
+    1953,
+    2222,
+    2426
+   ],
+   "deaths_per_100_accidents_pooled": 31.46,
+   "rate_95_interval": [
+    30.13,
+    32.85
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 13,
+    "fatalities_in_legacy_district_2011_13": 198,
+    "fatalities_used_for_score": 198,
+    "allocated_pro_rata": false,
+    "legacy_district": "Tiruchirappalli"
+   }
+  },
+  "explanation": "Ranked 3 of 37 (score 75.1; rank range across alternative weightings 1-5; High priority band, relative within Tamil Nadu). Main drivers: fatality burden (percentile 86: 692 deaths per year on average (2021-23)); black-spot history (percentile 81: 13 documented NH black spot(s) with 198 fatalities in 2011-13 in the legacy Tiruchirappalli district); emergency-care access gap (percentile 77: 8% of major-road length >10 km from a mapped hospital). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "13 MoRTH-listed spots in Tiruchirappalli (2011-13) with 198 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   },
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "31.5 deaths per 100 accidents (95% interval 30.1-32.8) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "High",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   },
+   {
+    "intervention": "Emergency-care access improvement (trauma care / ambulance positioning)",
+    "categories": [
+     "Emergency care access"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "8% of major-road length is more than 10 km from any mapped hospital (top quartile) and severity is above the state average.",
+    "source": "OpenStreetMap hospitals and roads",
+    "confidence": "Low",
+    "caveat": "Straight-line distance to any mapped hospital, not travel time or trauma capability; only about 3% of hospitals carry an emergency tag."
+   }
+  ]
+ },
+ {
+  "district": "Coimbatore",
+  "dtcode": 569,
+  "priority_rank": 4,
+  "priority_score": 73.7,
+  "priority_band": "High",
+  "rank_range_across_weightings": [
+   3,
+   9
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 100.0,
+   "severity_rate": 59.5,
+   "black_spot_history": 86.5,
+   "trend": 64.7,
+   "emergency_access_gap": 33.8
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    841,
+    1057,
+    1044
+   ],
+   "accidents_2021_2022_2023": [
+    2792,
+    3544,
+    3657
+   ],
+   "deaths_per_100_accidents_pooled": 29.44,
+   "rate_95_interval": [
+    28.39,
+    30.52
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 11,
+    "fatalities_in_legacy_district_2011_13": 286,
+    "fatalities_used_for_score": 286,
+    "allocated_pro_rata": false,
+    "legacy_district": "Coimbatore"
+   }
+  },
+  "explanation": "Ranked 4 of 37 (score 73.7; rank range across alternative weightings 3-9; High priority band, relative within Tamil Nadu). Main drivers: fatality burden (percentile 100: 981 deaths per year on average (2021-23)); black-spot history (percentile 86: 11 documented NH black spot(s) with 286 fatalities in 2011-13 in the legacy Coimbatore district); trend (percentile 65: deaths +24% from 2021 to 2023). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "11 MoRTH-listed spots in Coimbatore (2011-13) with 286 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   },
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "29.4 deaths per 100 accidents (95% interval 28.4-30.5) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "High",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   }
+  ]
+ },
+ {
+  "district": "Dindigul",
+  "dtcode": 572,
+  "priority_rank": 5,
+  "priority_score": 71.7,
+  "priority_band": "High",
+  "rank_range_across_weightings": [
+   1,
+   7
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 81.1,
+   "severity_rate": 83.8,
+   "black_spot_history": 12.2,
+   "trend": 94.1,
+   "emergency_access_gap": 97.3
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    539,
+    680,
+    755
+   ],
+   "accidents_2021_2022_2023": [
+    1747,
+    2002,
+    2296
+   ],
+   "deaths_per_100_accidents_pooled": 32.66,
+   "rate_95_interval": [
+    31.23,
+    34.13
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 0,
+    "fatalities_in_legacy_district_2011_13": 0,
+    "fatalities_used_for_score": 0,
+    "allocated_pro_rata": false,
+    "legacy_district": "Dindigul"
+   }
+  },
+  "explanation": "Ranked 5 of 37 (score 71.7; rank range across alternative weightings 1-7; High priority band, relative within Tamil Nadu). Main drivers: emergency-care access gap (percentile 97: 13% of major-road length >10 km from a mapped hospital); trend (percentile 94: deaths +40% from 2021 to 2023); crash severity (percentile 84: 32.7 deaths per 100 accidents (state 27.6; above state average beyond chance)). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "32.7 deaths per 100 accidents (95% interval 31.2-34.1) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "High",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   },
+   {
+    "intervention": "Emergency-care access improvement (trauma care / ambulance positioning)",
+    "categories": [
+     "Emergency care access"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "13% of major-road length is more than 10 km from any mapped hospital (top quartile) and severity is above the state average.",
+    "source": "OpenStreetMap hospitals and roads",
+    "confidence": "Low",
+    "caveat": "Straight-line distance to any mapped hospital, not travel time or trauma capability; only about 3% of hospitals carry an emergency tag."
+   }
+  ]
+ },
+ {
+  "district": "Tiruvannamalai",
+  "dtcode": 593,
+  "priority_rank": 6,
+  "priority_score": 71.1,
+  "priority_band": "High",
+  "rank_range_across_weightings": [
+   1,
+   7
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 70.3,
+   "severity_rate": 97.3,
+   "black_spot_history": 12.2,
+   "trend": 82.4,
+   "emergency_access_gap": 100.0
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    522,
+    565,
+    697
+   ],
+   "accidents_2021_2022_2023": [
+    1435,
+    1762,
+    1913
+   ],
+   "deaths_per_100_accidents_pooled": 34.91,
+   "rate_95_interval": [
+    33.31,
+    36.57
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 0,
+    "fatalities_in_legacy_district_2011_13": 0,
+    "fatalities_used_for_score": 0,
+    "allocated_pro_rata": false,
+    "legacy_district": "Tiruvannamalai"
+   }
+  },
+  "explanation": "Ranked 6 of 37 (score 71.1; rank range across alternative weightings 1-7; High priority band, relative within Tamil Nadu). Main drivers: emergency-care access gap (percentile 100: 16% of major-road length >10 km from a mapped hospital); crash severity (percentile 97: 34.9 deaths per 100 accidents (state 27.6; above state average beyond chance)); trend (percentile 82: deaths +34% from 2021 to 2023). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "34.9 deaths per 100 accidents (95% interval 33.3-36.6) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "High",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   },
+   {
+    "intervention": "Emergency-care access improvement (trauma care / ambulance positioning)",
+    "categories": [
+     "Emergency care access"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "16% of major-road length is more than 10 km from any mapped hospital (top quartile) and severity is above the state average.",
+    "source": "OpenStreetMap hospitals and roads",
+    "confidence": "Low",
+    "caveat": "Straight-line distance to any mapped hospital, not travel time or trauma capability; only about 3% of hospitals carry an emergency tag."
+   }
+  ]
+ },
+ {
+  "district": "Tiruppur",
+  "dtcode": 634,
+  "priority_rank": 7,
+  "priority_score": 68.1,
+  "priority_band": "High",
+  "rank_range_across_weightings": [
+   5,
+   13
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 97.3,
+   "severity_rate": 45.9,
+   "black_spot_history": 75.7,
+   "trend": 29.4,
+   "emergency_access_gap": 62.2
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    798,
+    899,
+    875
+   ],
+   "accidents_2021_2022_2023": [
+    2703,
+    3145,
+    3294
+   ],
+   "deaths_per_100_accidents_pooled": 28.13,
+   "rate_95_interval": [
+    27.06,
+    29.24
+   ],
+   "severity_vs_state": "not distinguishable from state average",
+   "blackspots": {
+    "count_in_legacy_district": 2,
+    "fatalities_in_legacy_district_2011_13": 70,
+    "fatalities_used_for_score": 70,
+    "allocated_pro_rata": false,
+    "legacy_district": "Tiruppur"
+   }
+  },
+  "explanation": "Ranked 7 of 37 (score 68.1; rank range across alternative weightings 5-13; High priority band, relative within Tamil Nadu). Main drivers: fatality burden (percentile 97: 857 deaths per year on average (2021-23)); black-spot history (percentile 76: 2 documented NH black spot(s) with 70 fatalities in 2011-13 in the legacy Tiruppur district); emergency-care access gap (percentile 62: 5% of major-road length >10 km from a mapped hospital). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "2 MoRTH-listed spots in Tiruppur (2011-13) with 70 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   }
+  ]
+ },
+ {
+  "district": "Tuticorin",
+  "dtcode": 594,
+  "priority_rank": 8,
+  "priority_score": 67.8,
+  "priority_band": "High",
+  "rank_range_across_weightings": [
+   3,
+   11
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 54.1,
+   "severity_rate": 91.9,
+   "black_spot_history": 73.0,
+   "trend": 58.8,
+   "emergency_access_gap": 54.1
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    394,
+    457,
+    486
+   ],
+   "accidents_2021_2022_2023": [
+    1253,
+    1246,
+    1440
+   ],
+   "deaths_per_100_accidents_pooled": 33.94,
+   "rate_95_interval": [
+    32.15,
+    35.81
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 3,
+    "fatalities_in_legacy_district_2011_13": 60,
+    "fatalities_used_for_score": 60,
+    "allocated_pro_rata": false,
+    "legacy_district": "Tuticorin"
+   }
+  },
+  "explanation": "Ranked 8 of 37 (score 67.8; rank range across alternative weightings 3-11; High priority band, relative within Tamil Nadu). Main drivers: crash severity (percentile 92: 33.9 deaths per 100 accidents (state 27.6; above state average beyond chance)); black-spot history (percentile 73: 3 documented NH black spot(s) with 60 fatalities in 2011-13 in the legacy Tuticorin district); trend (percentile 59: deaths +23% from 2021 to 2023). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "3 MoRTH-listed spots in Tuticorin (2011-13) with 60 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   },
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "33.9 deaths per 100 accidents (95% interval 32.1-35.8) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "High",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   }
+  ]
+ },
+ {
+  "district": "Krishnagiri",
+  "dtcode": 577,
+  "priority_rank": 9,
+  "priority_score": 64.1,
+  "priority_band": "High",
+  "rank_range_across_weightings": [
+   4,
+   11
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 78.4,
+   "severity_rate": 75.7,
+   "black_spot_history": 25.7,
+   "trend": 35.3,
+   "emergency_access_gap": 86.5
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    589,
+    646,
+    656
+   ],
+   "accidents_2021_2022_2023": [
+    1734,
+    2029,
+    2142
+   ],
+   "deaths_per_100_accidents_pooled": 32.02,
+   "rate_95_interval": [
+    30.6,
+    33.5
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 1,
+    "fatalities_in_legacy_district_2011_13": 14,
+    "fatalities_used_for_score": 14,
+    "allocated_pro_rata": false,
+    "legacy_district": "Krishnagiri"
+   }
+  },
+  "explanation": "Ranked 9 of 37 (score 64.1; rank range across alternative weightings 4-11; High priority band, relative within Tamil Nadu). Main drivers: emergency-care access gap (percentile 86: 10% of major-road length >10 km from a mapped hospital); fatality burden (percentile 78: 630 deaths per year on average (2021-23)); crash severity (percentile 76: 32.0 deaths per 100 accidents (state 27.6; above state average beyond chance)). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "1 MoRTH-listed spots in Krishnagiri (2011-13) with 14 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   },
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "32.0 deaths per 100 accidents (95% interval 30.6-33.5) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "High",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   },
+   {
+    "intervention": "Emergency-care access improvement (trauma care / ambulance positioning)",
+    "categories": [
+     "Emergency care access"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "10% of major-road length is more than 10 km from any mapped hospital (top quartile) and severity is above the state average.",
+    "source": "OpenStreetMap hospitals and roads",
+    "confidence": "Low",
+    "caveat": "Straight-line distance to any mapped hospital, not travel time or trauma capability; only about 3% of hospitals carry an emergency tag."
+   }
+  ]
+ },
+ {
+  "district": "Virudhunagar",
+  "dtcode": 597,
+  "priority_rank": 10,
+  "priority_score": 59.7,
+  "priority_band": "High",
+  "rank_range_across_weightings": [
+   7,
+   15
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 56.8,
+   "severity_rate": 86.5,
+   "black_spot_history": 50.0,
+   "trend": 41.2,
+   "emergency_access_gap": 45.9
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    436,
+    515,
+    502
+   ],
+   "accidents_2021_2022_2023": [
+    1276,
+    1458,
+    1650
+   ],
+   "deaths_per_100_accidents_pooled": 33.14,
+   "rate_95_interval": [
+    31.46,
+    34.89
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 2,
+    "fatalities_in_legacy_district_2011_13": 38,
+    "fatalities_used_for_score": 38,
+    "allocated_pro_rata": false,
+    "legacy_district": "Virudhunagar"
+   }
+  },
+  "explanation": "Ranked 10 of 37 (score 59.7; rank range across alternative weightings 7-15; High priority band, relative within Tamil Nadu). Main drivers: crash severity (percentile 86: 33.1 deaths per 100 accidents (state 27.6; above state average beyond chance)); fatality burden (percentile 57: 484 deaths per year on average (2021-23)); black-spot history (percentile 50: 2 documented NH black spot(s) with 38 fatalities in 2011-13 in the legacy Virudhunagar district). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "2 MoRTH-listed spots in Virudhunagar (2011-13) with 38 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   },
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "33.1 deaths per 100 accidents (95% interval 31.5-34.9) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "High",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   }
+  ]
+ },
+ {
+  "district": "Thiruvallur",
+  "dtcode": 589,
+  "priority_rank": 11,
+  "priority_score": 59.0,
+  "priority_band": "High",
+  "rank_range_across_weightings": [
+   10,
+   21
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 0.8,
+   "notes": "possible reporting break in 2022; trend not used"
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 73.0,
+   "severity_rate": 37.8,
+   "black_spot_history": 78.4,
+   "trend": null,
+   "emergency_access_gap": 40.5
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    331,
+    727,
+    730
+   ],
+   "accidents_2021_2022_2023": [
+    1274,
+    2595,
+    2624
+   ],
+   "deaths_per_100_accidents_pooled": 27.54,
+   "rate_95_interval": [
+    26.28,
+    28.84
+   ],
+   "severity_vs_state": "not distinguishable from state average",
+   "blackspots": {
+    "count_in_legacy_district": 4,
+    "fatalities_in_legacy_district_2011_13": 80,
+    "fatalities_used_for_score": 80,
+    "allocated_pro_rata": false,
+    "legacy_district": "Thiruvallur"
+   }
+  },
+  "explanation": "Ranked 11 of 37 (score 59.0; rank range across alternative weightings 10-21; High priority band, relative within Tamil Nadu). Main drivers: black-spot history (percentile 78: 4 documented NH black spot(s) with 80 fatalities in 2011-13 in the legacy Thiruvallur district); fatality burden (percentile 73: 596 deaths per year on average (2021-23)); emergency-care access gap (percentile 41: 2% of major-road length >10 km from a mapped hospital). Not used for this district: trend (data unavailable or unreliable). Confidence: High (notes: possible reporting break in 2022; trend not used). This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "4 MoRTH-listed spots in Thiruvallur (2011-13) with 80 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   }
+  ]
+ },
+ {
+  "district": "Namakkal",
+  "dtcode": 580,
+  "priority_rank": 12,
+  "priority_score": 57.8,
+  "priority_band": "High",
+  "rank_range_across_weightings": [
+   8,
+   22
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 59.5,
+   "severity_rate": 32.4,
+   "black_spot_history": 45.9,
+   "trend": 91.2,
+   "emergency_access_gap": 90.5
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    422,
+    529,
+    584
+   ],
+   "accidents_2021_2022_2023": [
+    1734,
+    2021,
+    2089
+   ],
+   "deaths_per_100_accidents_pooled": 26.27,
+   "rate_95_interval": [
+    24.97,
+    27.61
+   ],
+   "severity_vs_state": "not distinguishable from state average",
+   "blackspots": {
+    "count_in_legacy_district": 3,
+    "fatalities_in_legacy_district_2011_13": 34,
+    "fatalities_used_for_score": 34,
+    "allocated_pro_rata": false,
+    "legacy_district": "Namakkal"
+   }
+  },
+  "explanation": "Ranked 12 of 37 (score 57.8; rank range across alternative weightings 8-22; High priority band, relative within Tamil Nadu). Main drivers: trend (percentile 91: deaths +38% from 2021 to 2023); emergency-care access gap (percentile 91: 10% of major-road length >10 km from a mapped hospital); fatality burden (percentile 59: 512 deaths per year on average (2021-23)). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "3 MoRTH-listed spots in Namakkal (2011-13) with 34 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   }
+  ]
+ },
+ {
+  "district": "Salem",
+  "dtcode": 584,
+  "priority_rank": 13,
+  "priority_score": 57.2,
+  "priority_band": "Medium",
+  "rank_range_across_weightings": [
+   8,
+   25
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 91.9,
+   "severity_rate": 24.3,
+   "black_spot_history": 94.6,
+   "trend": 32.4,
+   "emergency_access_gap": 9.5
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    721,
+    868,
+    797
+   ],
+   "accidents_2021_2022_2023": [
+    2606,
+    3360,
+    3199
+   ],
+   "deaths_per_100_accidents_pooled": 26.03,
+   "rate_95_interval": [
+    25.0,
+    27.1
+   ],
+   "severity_vs_state": "below state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 4,
+    "fatalities_in_legacy_district_2011_13": 444,
+    "fatalities_used_for_score": 444,
+    "allocated_pro_rata": false,
+    "legacy_district": "Salem"
+   }
+  },
+  "explanation": "Ranked 13 of 37 (score 57.2; rank range across alternative weightings 8-25; Medium priority band, relative within Tamil Nadu). Main drivers: black-spot history (percentile 95: 4 documented NH black spot(s) with 444 fatalities in 2011-13 in the legacy Salem district); fatality burden (percentile 92: 795 deaths per year on average (2021-23)); trend (percentile 32: deaths +10% from 2021 to 2023). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Junction redesign",
+     "Road engineering",
+     "Signage and lighting",
+     "Speed management"
+    ],
+    "evidence_level": "Documented",
+    "evidence": "4 MoRTH-listed spots in Salem (2011-13) with 444 fatalities; documented causes/treatments for 4 of them: Road engineering (4 of 4), Junction redesign (3 of 4), Speed management (3 of 4), Signage and lighting (2 of 4).",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   }
+  ]
+ },
+ {
+  "district": "Sivaganga",
+  "dtcode": 585,
+  "priority_rank": 14,
+  "priority_score": 56.3,
+  "priority_band": "Medium",
+  "rank_range_across_weightings": [
+   8,
+   18
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 40.5,
+   "severity_rate": 89.2,
+   "black_spot_history": 67.6,
+   "trend": 47.1,
+   "emergency_access_gap": 24.3
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    337,
+    395,
+    392
+   ],
+   "accidents_2021_2022_2023": [
+    961,
+    1143,
+    1244
+   ],
+   "deaths_per_100_accidents_pooled": 33.57,
+   "rate_95_interval": [
+    31.64,
+    35.59
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 1,
+    "fatalities_in_legacy_district_2011_13": 50,
+    "fatalities_used_for_score": 50,
+    "allocated_pro_rata": false,
+    "legacy_district": "Sivaganga"
+   }
+  },
+  "explanation": "Ranked 14 of 37 (score 56.3; rank range across alternative weightings 8-18; Medium priority band, relative within Tamil Nadu). Main drivers: crash severity (percentile 89: 33.6 deaths per 100 accidents (state 27.6; above state average beyond chance)); black-spot history (percentile 68: 1 documented NH black spot(s) with 50 fatalities in 2011-13 in the legacy Sivaganga district); trend (percentile 47: deaths +16% from 2021 to 2023). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "1 MoRTH-listed spots in Sivaganga (2011-13) with 50 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   },
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "33.6 deaths per 100 accidents (95% interval 31.6-35.6) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "High",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   }
+  ]
+ },
+ {
+  "district": "Erode",
+  "dtcode": 573,
+  "priority_rank": 15,
+  "priority_score": 55.5,
+  "priority_band": "Medium",
+  "rank_range_across_weightings": [
+   9,
+   17
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 75.7,
+   "severity_rate": 56.8,
+   "black_spot_history": 12.2,
+   "trend": 76.5,
+   "emergency_access_gap": 56.8
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    525,
+    661,
+    687
+   ],
+   "accidents_2021_2022_2023": [
+    1852,
+    2155,
+    2396
+   ],
+   "deaths_per_100_accidents_pooled": 29.25,
+   "rate_95_interval": [
+    27.94,
+    30.61
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 0,
+    "fatalities_in_legacy_district_2011_13": 0,
+    "fatalities_used_for_score": 0,
+    "allocated_pro_rata": false,
+    "legacy_district": "Erode"
+   }
+  },
+  "explanation": "Ranked 15 of 37 (score 55.5; rank range across alternative weightings 9-17; Medium priority band, relative within Tamil Nadu). Main drivers: trend (percentile 76: deaths +31% from 2021 to 2023); fatality burden (percentile 76: 624 deaths per year on average (2021-23)); crash severity (percentile 57: 29.3 deaths per 100 accidents (state 27.6; above state average beyond chance)). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "29.3 deaths per 100 accidents (95% interval 27.9-30.6) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "High",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   }
+  ]
+ },
+ {
+  "district": "Villupuram",
+  "dtcode": 596,
+  "priority_rank": 16,
+  "priority_score": 54.6,
+  "priority_band": "Medium",
+  "rank_range_across_weightings": [
+   13,
+   28
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 0.9,
+   "notes": "black spots recorded under a district that was later split"
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 67.6,
+   "severity_rate": 13.5,
+   "black_spot_history": 97.3,
+   "trend": 17.6,
+   "emergency_access_gap": 64.9
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    520,
+    583,
+    564
+   ],
+   "accidents_2021_2022_2023": [
+    2131,
+    2403,
+    2591
+   ],
+   "deaths_per_100_accidents_pooled": 23.4,
+   "rate_95_interval": [
+    22.29,
+    24.55
+   ],
+   "severity_vs_state": "below state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 10,
+    "fatalities_in_legacy_district_2011_13": 834,
+    "fatalities_used_for_score": 545,
+    "allocated_pro_rata": true,
+    "legacy_district": "Villupuram"
+   }
+  },
+  "explanation": "Ranked 16 of 37 (score 54.6; rank range across alternative weightings 13-28; Medium priority band, relative within Tamil Nadu). Main drivers: black-spot history (percentile 97: 10 documented NH black spot(s) with 834 fatalities in 2011-13 in the legacy Villupuram district; 545 allocated to this district pro rata to current deaths (assumption)); fatality burden (percentile 68: 556 deaths per year on average (2021-23)); emergency-care access gap (percentile 65: 5% of major-road length >10 km from a mapped hospital). Confidence: High (notes: black spots recorded under a district that was later split). This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Emergency care access",
+     "Enforcement",
+     "Junction redesign",
+     "Road engineering",
+     "Signage and lighting",
+     "Speed management"
+    ],
+    "evidence_level": "Documented",
+    "evidence": "10 MoRTH-listed spots in Villupuram (2011-13) with 834 fatalities; documented causes/treatments for 9 of them: Enforcement (7 of 9), Junction redesign (7 of 9), Speed management (7 of 9), Signage and lighting (5 of 9), Road engineering (2 of 9), Emergency care access (1 of 9).",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Low",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding. Recorded under a district that was later split: exact current district unknown."
+   }
+  ]
+ },
+ {
+  "district": "Vellore",
+  "dtcode": 595,
+  "priority_rank": 17,
+  "priority_score": 50.6,
+  "priority_band": "Medium",
+  "rank_range_across_weightings": [
+   14,
+   24
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 0.9,
+   "notes": "black spots recorded under a district that was later split"
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 27.0,
+   "severity_rate": 64.9,
+   "black_spot_history": 55.4,
+   "trend": 79.4,
+   "emergency_access_gap": 48.6
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    246,
+    294,
+    328
+   ],
+   "accidents_2021_2022_2023": [
+    819,
+    976,
+    992
+   ],
+   "deaths_per_100_accidents_pooled": 31.14,
+   "rate_95_interval": [
+    29.11,
+    33.29
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 4,
+    "fatalities_in_legacy_district_2011_13": 110,
+    "fatalities_used_for_score": 41,
+    "allocated_pro_rata": true,
+    "legacy_district": "Vellore"
+   }
+  },
+  "explanation": "Ranked 17 of 37 (score 50.6; rank range across alternative weightings 14-24; Medium priority band, relative within Tamil Nadu). Main drivers: trend (percentile 79: deaths +33% from 2021 to 2023); crash severity (percentile 65: 31.1 deaths per 100 accidents (state 27.6; above state average beyond chance)); black-spot history (percentile 55: 4 documented NH black spot(s) with 110 fatalities in 2011-13 in the legacy Vellore district; 41 allocated to this district pro rata to current deaths (assumption)). Confidence: High (notes: black spots recorded under a district that was later split). This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "4 MoRTH-listed spots in Vellore (2011-13) with 110 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Low",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding. Recorded under a district that was later split: exact current district unknown."
+   },
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "31.1 deaths per 100 accidents (95% interval 29.1-33.3) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "High",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   }
+  ]
+ },
+ {
+  "district": "Ramanathapuram",
+  "dtcode": 583,
+  "priority_rank": 18,
+  "priority_score": 50.6,
+  "priority_band": "Medium",
+  "rank_range_across_weightings": [
+   13,
+   22
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 43.2,
+   "severity_rate": 67.6,
+   "black_spot_history": 12.2,
+   "trend": 73.5,
+   "emergency_access_gap": 73.0
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    335,
+    374,
+    426
+   ],
+   "accidents_2021_2022_2023": [
+    1107,
+    1211,
+    1310
+   ],
+   "deaths_per_100_accidents_pooled": 31.28,
+   "rate_95_interval": [
+    29.49,
+    33.16
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 0,
+    "fatalities_in_legacy_district_2011_13": 0,
+    "fatalities_used_for_score": 0,
+    "allocated_pro_rata": false,
+    "legacy_district": "Ramanathapuram"
+   }
+  },
+  "explanation": "Ranked 18 of 37 (score 50.6; rank range across alternative weightings 13-22; Medium priority band, relative within Tamil Nadu). Main drivers: trend (percentile 74: deaths +27% from 2021 to 2023); emergency-care access gap (percentile 73: 8% of major-road length >10 km from a mapped hospital); crash severity (percentile 68: 31.3 deaths per 100 accidents (state 27.6; above state average beyond chance)). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "31.3 deaths per 100 accidents (95% interval 29.5-33.2) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "High",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   }
+  ]
+ },
+ {
+  "district": "Kallakurichi",
+  "dtcode": 729,
+  "priority_rank": 19,
+  "priority_score": 50.3,
+  "priority_band": "Medium",
+  "rank_range_across_weightings": [
+   15,
+   32
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 0.9,
+   "notes": "black spots recorded under a district that was later split"
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 29.7,
+   "severity_rate": 29.7,
+   "black_spot_history": 89.2,
+   "trend": 55.9,
+   "emergency_access_gap": 70.3
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    275,
+    284,
+    327
+   ],
+   "accidents_2021_2022_2023": [
+    1070,
+    1147,
+    1166
+   ],
+   "deaths_per_100_accidents_pooled": 26.19,
+   "rate_95_interval": [
+    24.49,
+    27.97
+   ],
+   "severity_vs_state": "not distinguishable from state average",
+   "blackspots": {
+    "count_in_legacy_district": 10,
+    "fatalities_in_legacy_district_2011_13": 834,
+    "fatalities_used_for_score": 289,
+    "allocated_pro_rata": true,
+    "legacy_district": "Villupuram"
+   }
+  },
+  "explanation": "Ranked 19 of 37 (score 50.3; rank range across alternative weightings 15-32; Medium priority band, relative within Tamil Nadu). Main drivers: black-spot history (percentile 89: 10 documented NH black spot(s) with 834 fatalities in 2011-13 in the legacy Villupuram district; 289 allocated to this district pro rata to current deaths (assumption)); emergency-care access gap (percentile 70: 8% of major-road length >10 km from a mapped hospital); trend (percentile 56: deaths +19% from 2021 to 2023). Confidence: High (notes: black spots recorded under a district that was later split). This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Emergency care access",
+     "Enforcement",
+     "Junction redesign",
+     "Road engineering",
+     "Signage and lighting",
+     "Speed management"
+    ],
+    "evidence_level": "Documented",
+    "evidence": "10 MoRTH-listed spots in Villupuram (2011-13) with 834 fatalities; documented causes/treatments for 9 of them: Enforcement (7 of 9), Junction redesign (7 of 9), Speed management (7 of 9), Signage and lighting (5 of 9), Road engineering (2 of 9), Emergency care access (1 of 9).",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Low",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding. Recorded under a district that was later split: exact current district unknown."
+   }
+  ]
+ },
+ {
+  "district": "Perambalur",
+  "dtcode": 581,
+  "priority_rank": 20,
+  "priority_score": 48.8,
+  "priority_band": "Medium",
+  "rank_range_across_weightings": [
+   10,
+   30
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 8.1,
+   "severity_rate": 100.0,
+   "black_spot_history": 25.7,
+   "trend": 20.6,
+   "emergency_access_gap": 94.6
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    173,
+    228,
+    188
+   ],
+   "accidents_2021_2022_2023": [
+    511,
+    550,
+    529
+   ],
+   "deaths_per_100_accidents_pooled": 37.04,
+   "rate_95_interval": [
+    34.11,
+    40.16
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 1,
+    "fatalities_in_legacy_district_2011_13": 14,
+    "fatalities_used_for_score": 14,
+    "allocated_pro_rata": false,
+    "legacy_district": "Perambalur"
+   }
+  },
+  "explanation": "Ranked 20 of 37 (score 48.8; rank range across alternative weightings 10-30; Medium priority band, relative within Tamil Nadu). Main drivers: crash severity (percentile 100: 37.0 deaths per 100 accidents (state 27.6; above state average beyond chance)); emergency-care access gap (percentile 95: 11% of major-road length >10 km from a mapped hospital); black-spot history (percentile 26: 1 documented NH black spot(s) with 14 fatalities in 2011-13 in the legacy Perambalur district). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "1 MoRTH-listed spots in Perambalur (2011-13) with 14 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   },
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "37.0 deaths per 100 accidents (95% interval 34.1-40.2) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "High",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   },
+   {
+    "intervention": "Emergency-care access improvement (trauma care / ambulance positioning)",
+    "categories": [
+     "Emergency care access"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "11% of major-road length is more than 10 km from any mapped hospital (top quartile) and severity is above the state average.",
+    "source": "OpenStreetMap hospitals and roads",
+    "confidence": "Low",
+    "caveat": "Straight-line distance to any mapped hospital, not travel time or trauma capability; only about 3% of hospitals carry an emergency tag."
+   }
+  ]
+ },
+ {
+  "district": "Ranipet",
+  "dtcode": 731,
+  "priority_rank": 21,
+  "priority_score": 48.6,
+  "priority_band": "Medium",
+  "rank_range_across_weightings": [
+   18,
+   27
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 0.9,
+   "notes": "black spots recorded under a district that was later split"
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 21.6,
+   "severity_rate": 62.2,
+   "black_spot_history": 50.0,
+   "trend": 50.0,
+   "emergency_access_gap": 77.0
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    242,
+    271,
+    283
+   ],
+   "accidents_2021_2022_2023": [
+    833,
+    858,
+    911
+   ],
+   "deaths_per_100_accidents_pooled": 30.59,
+   "rate_95_interval": [
+    28.5,
+    32.79
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 4,
+    "fatalities_in_legacy_district_2011_13": 110,
+    "fatalities_used_for_score": 38,
+    "allocated_pro_rata": true,
+    "legacy_district": "Vellore"
+   }
+  },
+  "explanation": "Ranked 21 of 37 (score 48.6; rank range across alternative weightings 18-27; Medium priority band, relative within Tamil Nadu). Main drivers: emergency-care access gap (percentile 77: 8% of major-road length >10 km from a mapped hospital); crash severity (percentile 62: 30.6 deaths per 100 accidents (state 27.6; above state average beyond chance)); black-spot history (percentile 50: 4 documented NH black spot(s) with 110 fatalities in 2011-13 in the legacy Vellore district; 38 allocated to this district pro rata to current deaths (assumption)). Confidence: High (notes: black spots recorded under a district that was later split). This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "4 MoRTH-listed spots in Vellore (2011-13) with 110 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Low",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding. Recorded under a district that was later split: exact current district unknown."
+   },
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "30.6 deaths per 100 accidents (95% interval 28.5-32.8) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "High",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   },
+   {
+    "intervention": "Emergency-care access improvement (trauma care / ambulance positioning)",
+    "categories": [
+     "Emergency care access"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "8% of major-road length is more than 10 km from any mapped hospital (top quartile) and severity is above the state average.",
+    "source": "OpenStreetMap hospitals and roads",
+    "confidence": "Low",
+    "caveat": "Straight-line distance to any mapped hospital, not travel time or trauma capability; only about 3% of hospitals carry an emergency tag."
+   },
+   {
+    "intervention": "Corridor-focused heavy-vehicle enforcement and driver training",
+    "categories": [
+     "Heavy-vehicle safety training",
+     "Enforcement"
+    ],
+    "evidence_level": "Hypothesis",
+    "evidence": "Dense major-road network (23.6 km per 100 km2, top quartile) plus above-average severity. Statewide, trucks/lorries were the impacting vehicle in 14.2% of deaths in 2025.",
+    "source": "OpenStreetMap roads; MoRTH 2025 Annexure 29",
+    "confidence": "Low",
+    "caveat": "No district-level heavy-vehicle crash or traffic-count data exists. Road density is only a proxy for heavy-vehicle exposure."
+   }
+  ]
+ },
+ {
+  "district": "Kanchipuram",
+  "dtcode": 574,
+  "priority_rank": 22,
+  "priority_score": 48.5,
+  "priority_band": "Medium",
+  "rank_range_across_weightings": [
+   20,
+   30
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 0.9,
+   "notes": "black spots recorded under a district that was later split"
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 24.3,
+   "severity_rate": 48.6,
+   "black_spot_history": 91.9,
+   "trend": 61.8,
+   "emergency_access_gap": 29.7
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    240,
+    303,
+    297
+   ],
+   "accidents_2021_2022_2023": [
+    910,
+    1011,
+    1039
+   ],
+   "deaths_per_100_accidents_pooled": 28.38,
+   "rate_95_interval": [
+    26.49,
+    30.36
+   ],
+   "severity_vs_state": "not distinguishable from state average",
+   "blackspots": {
+    "count_in_legacy_district": 15,
+    "fatalities_in_legacy_district_2011_13": 1175,
+    "fatalities_used_for_score": 310,
+    "allocated_pro_rata": true,
+    "legacy_district": "Kanchipuram"
+   }
+  },
+  "explanation": "Ranked 22 of 37 (score 48.5; rank range across alternative weightings 20-30; Medium priority band, relative within Tamil Nadu). Main drivers: black-spot history (percentile 92: 15 documented NH black spot(s) with 1175 fatalities in 2011-13 in the legacy Kanchipuram district; 310 allocated to this district pro rata to current deaths (assumption)); trend (percentile 62: deaths +24% from 2021 to 2023); crash severity (percentile 49: 28.4 deaths per 100 accidents (state 27.6; not distinguishable from state average)). Confidence: High (notes: black spots recorded under a district that was later split). This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Emergency care access",
+     "Enforcement",
+     "Junction redesign",
+     "Signage and lighting",
+     "Speed management"
+    ],
+    "evidence_level": "Documented",
+    "evidence": "15 MoRTH-listed spots in Kanchipuram (2011-13) with 1175 fatalities; documented causes/treatments for 8 of them: Junction redesign (6 of 8), Speed management (6 of 8), Signage and lighting (5 of 8), Enforcement (3 of 8), Emergency care access (1 of 8). Plus 2 additional spot(s) listed from 2014 fatalities (21 fatalities).",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Low",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding. Recorded under a district that was later split: exact current district unknown."
+   }
+  ]
+ },
+ {
+  "district": "Karur",
+  "dtcode": 576,
+  "priority_rank": 23,
+  "priority_score": 47.0,
+  "priority_band": "Medium",
+  "rank_range_across_weightings": [
+   11,
+   31
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 45.9,
+   "severity_rate": 94.6,
+   "black_spot_history": 31.1,
+   "trend": 2.9,
+   "emergency_access_gap": 20.3
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    413,
+    382,
+    362
+   ],
+   "accidents_2021_2022_2023": [
+    1111,
+    1101,
+    1132
+   ],
+   "deaths_per_100_accidents_pooled": 34.6,
+   "rate_95_interval": [
+    32.63,
+    36.65
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 1,
+    "fatalities_in_legacy_district_2011_13": 16,
+    "fatalities_used_for_score": 16,
+    "allocated_pro_rata": false,
+    "legacy_district": "Karur"
+   }
+  },
+  "explanation": "Ranked 23 of 37 (score 47.0; rank range across alternative weightings 11-31; Medium priority band, relative within Tamil Nadu). Main drivers: crash severity (percentile 95: 34.6 deaths per 100 accidents (state 27.6; above state average beyond chance)); fatality burden (percentile 46: 386 deaths per year on average (2021-23)); black-spot history (percentile 31: 1 documented NH black spot(s) with 16 fatalities in 2011-13 in the legacy Karur district). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "1 MoRTH-listed spots in Karur (2011-13) with 16 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   },
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "34.6 deaths per 100 accidents (95% interval 32.6-36.7) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "High",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   }
+  ]
+ },
+ {
+  "district": "Cuddalore",
+  "dtcode": 570,
+  "priority_rank": 24,
+  "priority_score": 46.4,
+  "priority_band": "Medium",
+  "rank_range_across_weightings": [
+   17,
+   32
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 64.9,
+   "severity_rate": 5.4,
+   "black_spot_history": 83.8,
+   "trend": 11.8,
+   "emergency_access_gap": 51.4
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    550,
+    478,
+    585
+   ],
+   "accidents_2021_2022_2023": [
+    2927,
+    3426,
+    3121
+   ],
+   "deaths_per_100_accidents_pooled": 17.03,
+   "rate_95_interval": [
+    16.2,
+    17.88
+   ],
+   "severity_vs_state": "below state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 7,
+    "fatalities_in_legacy_district_2011_13": 206,
+    "fatalities_used_for_score": 206,
+    "allocated_pro_rata": false,
+    "legacy_district": "Cuddalore"
+   }
+  },
+  "explanation": "Ranked 24 of 37 (score 46.4; rank range across alternative weightings 17-32; Medium priority band, relative within Tamil Nadu). Main drivers: black-spot history (percentile 84: 7 documented NH black spot(s) with 206 fatalities in 2011-13 in the legacy Cuddalore district); fatality burden (percentile 65: 538 deaths per year on average (2021-23)); emergency-care access gap (percentile 51: 4% of major-road length >10 km from a mapped hospital). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Signage and lighting",
+     "Speed management"
+    ],
+    "evidence_level": "Documented",
+    "evidence": "7 MoRTH-listed spots in Cuddalore (2011-13) with 206 fatalities; documented causes/treatments for 2 of them: Signage and lighting (2 of 2), Speed management (2 of 2).",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   }
+  ]
+ },
+ {
+  "district": "Thanjavur",
+  "dtcode": 586,
+  "priority_rank": 25,
+  "priority_score": 46.3,
+  "priority_band": "Medium",
+  "rank_range_across_weightings": [
+   16,
+   29
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 62.2,
+   "severity_rate": 21.6,
+   "black_spot_history": 55.4,
+   "trend": 97.1,
+   "emergency_access_gap": 9.5
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    431,
+    551,
+    609
+   ],
+   "accidents_2021_2022_2023": [
+    1849,
+    2224,
+    2327
+   ],
+   "deaths_per_100_accidents_pooled": 24.86,
+   "rate_95_interval": [
+    23.65,
+    26.11
+   ],
+   "severity_vs_state": "below state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 3,
+    "fatalities_in_legacy_district_2011_13": 41,
+    "fatalities_used_for_score": 41,
+    "allocated_pro_rata": false,
+    "legacy_district": "Thanjavur"
+   }
+  },
+  "explanation": "Ranked 25 of 37 (score 46.3; rank range across alternative weightings 16-29; Medium priority band, relative within Tamil Nadu). Main drivers: trend (percentile 97: deaths +41% from 2021 to 2023); fatality burden (percentile 62: 530 deaths per year on average (2021-23)); black-spot history (percentile 55: 3 documented NH black spot(s) with 41 fatalities in 2011-13 in the legacy Thanjavur district). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "3 MoRTH-listed spots in Thanjavur (2011-13) with 41 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   }
+  ]
+ },
+ {
+  "district": "Pudukkottai",
+  "dtcode": 582,
+  "priority_rank": 26,
+  "priority_score": 45.8,
+  "priority_band": "Lower",
+  "rank_range_across_weightings": [
+   15,
+   28
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 51.4,
+   "severity_rate": 40.5,
+   "black_spot_history": 12.2,
+   "trend": 52.9,
+   "emergency_access_gap": 83.8
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    380,
+    497,
+    447
+   ],
+   "accidents_2021_2022_2023": [
+    1369,
+    1731,
+    1681
+   ],
+   "deaths_per_100_accidents_pooled": 27.69,
+   "rate_95_interval": [
+    26.22,
+    29.23
+   ],
+   "severity_vs_state": "not distinguishable from state average",
+   "blackspots": {
+    "count_in_legacy_district": 0,
+    "fatalities_in_legacy_district_2011_13": 0,
+    "fatalities_used_for_score": 0,
+    "allocated_pro_rata": false,
+    "legacy_district": "Pudukkottai"
+   }
+  },
+  "explanation": "Ranked 26 of 37 (score 45.8; rank range across alternative weightings 15-28; Lower priority band, relative within Tamil Nadu). Main drivers: emergency-care access gap (percentile 84: 9% of major-road length >10 km from a mapped hospital); trend (percentile 53: deaths +18% from 2021 to 2023); fatality burden (percentile 51: 441 deaths per year on average (2021-23)). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "No district-specific intervention supported by current evidence",
+    "categories": [],
+    "evidence_level": "n/a",
+    "evidence": "No documented NH black spots in this district's records; severity is not distinguishable from state average.",
+    "source": "-",
+    "confidence": "High",
+    "caveat": "Absence of evidence is not evidence of safety; statewide measures still apply."
+   }
+  ]
+ },
+ {
+  "district": "Tirunelveli",
+  "dtcode": 592,
+  "priority_rank": 27,
+  "priority_score": 45.4,
+  "priority_band": "Lower",
+  "rank_range_across_weightings": [
+   18,
+   29
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 0.9,
+   "notes": "black spots recorded under a district that was later split"
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 48.6,
+   "severity_rate": 51.4,
+   "black_spot_history": 60.8,
+   "trend": 44.1,
+   "emergency_access_gap": 9.5
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    359,
+    408,
+    415
+   ],
+   "accidents_2021_2022_2023": [
+    1280,
+    1294,
+    1531
+   ],
+   "deaths_per_100_accidents_pooled": 28.79,
+   "rate_95_interval": [
+    27.18,
+    30.48
+   ],
+   "severity_vs_state": "not distinguishable from state average",
+   "blackspots": {
+    "count_in_legacy_district": 5,
+    "fatalities_in_legacy_district_2011_13": 72,
+    "fatalities_used_for_score": 44,
+    "allocated_pro_rata": true,
+    "legacy_district": "Tirunelveli"
+   }
+  },
+  "explanation": "Ranked 27 of 37 (score 45.4; rank range across alternative weightings 18-29; Lower priority band, relative within Tamil Nadu). Main drivers: black-spot history (percentile 61: 5 documented NH black spot(s) with 72 fatalities in 2011-13 in the legacy Tirunelveli district; 44 allocated to this district pro rata to current deaths (assumption)); crash severity (percentile 51: 28.8 deaths per 100 accidents (state 27.6; not distinguishable from state average)); fatality burden (percentile 49: 394 deaths per year on average (2021-23)). Confidence: High (notes: black spots recorded under a district that was later split). This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "5 MoRTH-listed spots in Tirunelveli (2011-13) with 72 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Low",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding. Recorded under a district that was later split: exact current district unknown."
+   }
+  ]
+ },
+ {
+  "district": "Ariyalur",
+  "dtcode": 610,
+  "priority_rank": 28,
+  "priority_score": 45.3,
+  "priority_band": "Lower",
+  "rank_range_across_weightings": [
+   15,
+   33
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 5.4,
+   "severity_rate": 78.4,
+   "black_spot_history": 39.2,
+   "trend": 26.5,
+   "emergency_access_gap": 90.5
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    174,
+    184,
+    190
+   ],
+   "accidents_2021_2022_2023": [
+    545,
+    562,
+    584
+   ],
+   "deaths_per_100_accidents_pooled": 32.41,
+   "rate_95_interval": [
+    29.75,
+    35.24
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 2,
+    "fatalities_in_legacy_district_2011_13": 28,
+    "fatalities_used_for_score": 28,
+    "allocated_pro_rata": false,
+    "legacy_district": "Ariyalur"
+   }
+  },
+  "explanation": "Ranked 28 of 37 (score 45.3; rank range across alternative weightings 15-33; Lower priority band, relative within Tamil Nadu). Main drivers: emergency-care access gap (percentile 91: 10% of major-road length >10 km from a mapped hospital); crash severity (percentile 78: 32.4 deaths per 100 accidents (state 27.6; above state average beyond chance)); black-spot history (percentile 39: 2 documented NH black spot(s) with 28 fatalities in 2011-13 in the legacy Ariyalur district). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "2 MoRTH-listed spots in Ariyalur (2011-13) with 28 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   },
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "32.4 deaths per 100 accidents (95% interval 29.7-35.2) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "High",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   },
+   {
+    "intervention": "Emergency-care access improvement (trauma care / ambulance positioning)",
+    "categories": [
+     "Emergency care access"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "10% of major-road length is more than 10 km from any mapped hospital (top quartile) and severity is above the state average.",
+    "source": "OpenStreetMap hospitals and roads",
+    "confidence": "Low",
+    "caveat": "Straight-line distance to any mapped hospital, not travel time or trauma capability; only about 3% of hospitals carry an emergency tag."
+   }
+  ]
+ },
+ {
+  "district": "Tirupathur",
+  "dtcode": 732,
+  "priority_rank": 29,
+  "priority_score": 43.7,
+  "priority_band": "Lower",
+  "rank_range_across_weightings": [
+   19,
+   31
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 0.9,
+   "notes": "black spots recorded under a district that was later split"
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 13.5,
+   "severity_rate": 73.0,
+   "black_spot_history": 43.2,
+   "trend": 5.9,
+   "emergency_access_gap": 81.1
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    226,
+    217,
+    217
+   ],
+   "accidents_2021_2022_2023": [
+    709,
+    766,
+    622
+   ],
+   "deaths_per_100_accidents_pooled": 31.47,
+   "rate_95_interval": [
+    29.12,
+    33.97
+   ],
+   "severity_vs_state": "above state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 4,
+    "fatalities_in_legacy_district_2011_13": 110,
+    "fatalities_used_for_score": 31,
+    "allocated_pro_rata": true,
+    "legacy_district": "Vellore"
+   }
+  },
+  "explanation": "Ranked 29 of 37 (score 43.7; rank range across alternative weightings 19-31; Lower priority band, relative within Tamil Nadu). Main drivers: emergency-care access gap (percentile 81: 9% of major-road length >10 km from a mapped hospital); crash severity (percentile 73: 31.5 deaths per 100 accidents (state 27.6; above state average beyond chance)); black-spot history (percentile 43: 4 documented NH black spot(s) with 110 fatalities in 2011-13 in the legacy Vellore district; 31 allocated to this district pro rata to current deaths (assumption)). Confidence: High (notes: black spots recorded under a district that was later split). This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "4 MoRTH-listed spots in Vellore (2011-13) with 110 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Low",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding. Recorded under a district that was later split: exact current district unknown."
+   },
+   {
+    "intervention": "Severity review: speed management and enforcement",
+    "categories": [
+     "Speed management",
+     "Enforcement"
+    ],
+    "evidence_level": "Indicated (problem) / Hypothesis (cause)",
+    "evidence": "31.5 deaths per 100 accidents (95% interval 29.1-34.0) vs state 27.6: higher than the state average beyond chance.",
+    "source": "TN district accident table 2021-23 (matches MoRTH 2021 and TN report 2023)",
+    "confidence": "High",
+    "caveat": "The data show crashes are unusually deadly here, not why. Crash-cause data (FIR/e-DAR) are needed before choosing speed or enforcement measures."
+   },
+   {
+    "intervention": "Emergency-care access improvement (trauma care / ambulance positioning)",
+    "categories": [
+     "Emergency care access"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "9% of major-road length is more than 10 km from any mapped hospital (top quartile) and severity is above the state average.",
+    "source": "OpenStreetMap hospitals and roads",
+    "confidence": "Low",
+    "caveat": "Straight-line distance to any mapped hospital, not travel time or trauma capability; only about 3% of hospitals carry an emergency tag."
+   }
+  ]
+ },
+ {
+  "district": "Theni",
+  "dtcode": 588,
+  "priority_rank": 30,
+  "priority_score": 39.4,
+  "priority_band": "Lower",
+  "rank_range_across_weightings": [
+   26,
+   31
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 32.4,
+   "severity_rate": 43.2,
+   "black_spot_history": 35.1,
+   "trend": 88.2,
+   "emergency_access_gap": 20.3
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    239,
+    338,
+    327
+   ],
+   "accidents_2021_2022_2023": [
+    960,
+    1121,
+    1177
+   ],
+   "deaths_per_100_accidents_pooled": 27.75,
+   "rate_95_interval": [
+    25.97,
+    29.62
+   ],
+   "severity_vs_state": "not distinguishable from state average",
+   "blackspots": {
+    "count_in_legacy_district": 1,
+    "fatalities_in_legacy_district_2011_13": 25,
+    "fatalities_used_for_score": 25,
+    "allocated_pro_rata": false,
+    "legacy_district": "Theni"
+   }
+  },
+  "explanation": "Ranked 30 of 37 (score 39.4; rank range across alternative weightings 26-31; Lower priority band, relative within Tamil Nadu). Main drivers: trend (percentile 88: deaths +37% from 2021 to 2023); crash severity (percentile 43: 27.7 deaths per 100 accidents (state 27.6; not distinguishable from state average)); black-spot history (percentile 35: 1 documented NH black spot(s) with 25 fatalities in 2011-13 in the legacy Theni district). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "1 MoRTH-listed spots in Theni (2011-13) with 25 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   }
+  ]
+ },
+ {
+  "district": "Dharmapuri",
+  "dtcode": 571,
+  "priority_rank": 31,
+  "priority_score": 36.6,
+  "priority_band": "Lower",
+  "rank_range_across_weightings": [
+   29,
+   33
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 37.8,
+   "severity_rate": 27.0,
+   "black_spot_history": 64.9,
+   "trend": 14.7,
+   "emergency_access_gap": 27.0
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    317,
+    389,
+    343
+   ],
+   "accidents_2021_2022_2023": [
+    1240,
+    1357,
+    1420
+   ],
+   "deaths_per_100_accidents_pooled": 26.11,
+   "rate_95_interval": [
+    24.56,
+    27.74
+   ],
+   "severity_vs_state": "not distinguishable from state average",
+   "blackspots": {
+    "count_in_legacy_district": 1,
+    "fatalities_in_legacy_district_2011_13": 49,
+    "fatalities_used_for_score": 49,
+    "allocated_pro_rata": false,
+    "legacy_district": "Dharmapuri"
+   }
+  },
+  "explanation": "Ranked 31 of 37 (score 36.6; rank range across alternative weightings 29-33; Lower priority band, relative within Tamil Nadu). Main drivers: black-spot history (percentile 65: 1 documented NH black spot(s) with 49 fatalities in 2011-13 in the legacy Dharmapuri district); fatality burden (percentile 38: 350 deaths per year on average (2021-23)); crash severity (percentile 27: 26.1 deaths per 100 accidents (state 27.6; not distinguishable from state average)). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "1 MoRTH-listed spots in Dharmapuri (2011-13) with 49 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   }
+  ]
+ },
+ {
+  "district": "Nagapattinam (incl. Mayiladuthurai)",
+  "dtcode": 579,
+  "priority_rank": 32,
+  "priority_score": 35.0,
+  "priority_band": "Lower",
+  "rank_range_across_weightings": [
+   30,
+   36
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 18.9,
+   "severity_rate": 8.1,
+   "black_spot_history": 70.3,
+   "trend": 67.6,
+   "emergency_access_gap": 43.2
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    225,
+    287,
+    280
+   ],
+   "accidents_2021_2022_2023": [
+    1024,
+    1252,
+    1300
+   ],
+   "deaths_per_100_accidents_pooled": 22.15,
+   "rate_95_interval": [
+    20.63,
+    23.75
+   ],
+   "severity_vs_state": "below state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 2,
+    "fatalities_in_legacy_district_2011_13": 51,
+    "fatalities_used_for_score": 51,
+    "allocated_pro_rata": false,
+    "legacy_district": "Nagapattinam"
+   }
+  },
+  "explanation": "Ranked 32 of 37 (score 35.0; rank range across alternative weightings 30-36; Lower priority band, relative within Tamil Nadu). Main drivers: black-spot history (percentile 70: 2 documented NH black spot(s) with 51 fatalities in 2011-13 in the legacy Nagapattinam district); trend (percentile 68: deaths +24% from 2021 to 2023); emergency-care access gap (percentile 43: 2% of major-road length >10 km from a mapped hospital). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Road engineering",
+     "Speed management"
+    ],
+    "evidence_level": "Documented",
+    "evidence": "2 MoRTH-listed spots in Nagapattinam (2011-13) with 51 fatalities; documented causes/treatments for 1 of them: Road engineering (1 of 1), Speed management (1 of 1).",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   }
+  ]
+ },
+ {
+  "district": "Chennai",
+  "dtcode": 568,
+  "priority_rank": 33,
+  "priority_score": 33.0,
+  "priority_band": "Lower",
+  "rank_range_across_weightings": [
+   19,
+   37
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 0.8,
+   "notes": "possible reporting break in 2022; trend not used"
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 83.8,
+   "severity_rate": 2.7,
+   "black_spot_history": 12.2,
+   "trend": null,
+   "emergency_access_gap": 9.5
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    999,
+    507,
+    504
+   ],
+   "accidents_2021_2022_2023": [
+    5035,
+    3453,
+    3654
+   ],
+   "deaths_per_100_accidents_pooled": 16.55,
+   "rate_95_interval": [
+    15.84,
+    17.29
+   ],
+   "severity_vs_state": "below state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 0,
+    "fatalities_in_legacy_district_2011_13": 0,
+    "fatalities_used_for_score": 0,
+    "allocated_pro_rata": false,
+    "legacy_district": "Chennai"
+   }
+  },
+  "explanation": "Ranked 33 of 37 (score 33.0; rank range across alternative weightings 19-37; Lower priority band, relative within Tamil Nadu). Main drivers: fatality burden (percentile 84: 670 deaths per year on average (2021-23)); black-spot history (percentile 12: 0 documented NH black spot(s) with 0 fatalities in 2011-13 in the legacy Chennai district); emergency-care access gap (percentile 9: 0% of major-road length >10 km from a mapped hospital). Not used for this district: trend (data unavailable or unreliable). Confidence: High (notes: possible reporting break in 2022; trend not used). This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "No district-specific intervention supported by current evidence",
+    "categories": [],
+    "evidence_level": "n/a",
+    "evidence": "No documented NH black spots in this district's records; severity is below state average beyond chance.",
+    "source": "-",
+    "confidence": "High",
+    "caveat": "Absence of evidence is not evidence of safety; statewide measures still apply."
+   }
+  ]
+ },
+ {
+  "district": "Thiruvarur",
+  "dtcode": 590,
+  "priority_rank": 34,
+  "priority_score": 28.1,
+  "priority_band": "Lower",
+  "rank_range_across_weightings": [
+   31,
+   35
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 10.8,
+   "severity_rate": 35.1,
+   "black_spot_history": 12.2,
+   "trend": 85.3,
+   "emergency_access_gap": 33.8
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    168,
+    216,
+    227
+   ],
+   "accidents_2021_2022_2023": [
+    621,
+    727,
+    893
+   ],
+   "deaths_per_100_accidents_pooled": 27.26,
+   "rate_95_interval": [
+    25.15,
+    29.51
+   ],
+   "severity_vs_state": "not distinguishable from state average",
+   "blackspots": {
+    "count_in_legacy_district": 0,
+    "fatalities_in_legacy_district_2011_13": 0,
+    "fatalities_used_for_score": 0,
+    "allocated_pro_rata": false,
+    "legacy_district": "Thiruvarur"
+   }
+  },
+  "explanation": "Ranked 34 of 37 (score 28.1; rank range across alternative weightings 31-35; Lower priority band, relative within Tamil Nadu). Main drivers: trend (percentile 85: deaths +35% from 2021 to 2023); crash severity (percentile 35: 27.3 deaths per 100 accidents (state 27.6; not distinguishable from state average)); emergency-care access gap (percentile 34: 2% of major-road length >10 km from a mapped hospital). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "No district-specific intervention supported by current evidence",
+    "categories": [],
+    "evidence_level": "n/a",
+    "evidence": "No documented NH black spots in this district's records; severity is not distinguishable from state average.",
+    "source": "-",
+    "confidence": "High",
+    "caveat": "Absence of evidence is not evidence of safety; statewide measures still apply."
+   }
+  ]
+ },
+ {
+  "district": "Kanniyakumari",
+  "dtcode": 575,
+  "priority_rank": 35,
+  "priority_score": 24.6,
+  "priority_band": "Lower",
+  "rank_range_across_weightings": [
+   33,
+   36
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 1.0,
+   "notes": ""
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 35.1,
+   "severity_rate": 16.2,
+   "black_spot_history": 31.1,
+   "trend": 23.5,
+   "emergency_access_gap": 9.5
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    321,
+    306,
+    350
+   ],
+   "accidents_2021_2022_2023": [
+    1225,
+    1381,
+    1471
+   ],
+   "deaths_per_100_accidents_pooled": 23.96,
+   "rate_95_interval": [
+    22.48,
+    25.51
+   ],
+   "severity_vs_state": "below state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 1,
+    "fatalities_in_legacy_district_2011_13": 16,
+    "fatalities_used_for_score": 16,
+    "allocated_pro_rata": false,
+    "legacy_district": "Kanniyakumari"
+   }
+  },
+  "explanation": "Ranked 35 of 37 (score 24.6; rank range across alternative weightings 33-36; Lower priority band, relative within Tamil Nadu). Main drivers: fatality burden (percentile 35: 326 deaths per year on average (2021-23)); black-spot history (percentile 31: 1 documented NH black spot(s) with 16 fatalities in 2011-13 in the legacy Kanniyakumari district); trend (percentile 24: deaths +9% from 2021 to 2023). Confidence: High. This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "1 MoRTH-listed spots in Kanniyakumari (2011-13) with 16 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Medium",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding."
+   }
+  ]
+ },
+ {
+  "district": "The Nilgiris",
+  "dtcode": 587,
+  "priority_rank": 36,
+  "priority_score": 21.6,
+  "priority_band": "Lower",
+  "rank_range_across_weightings": [
+   34,
+   37
+  ],
+  "confidence": {
+   "level": "Medium",
+   "score": 0.7,
+   "notes": "small accident base (659 in 3 years)"
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 2.7,
+   "severity_rate": 10.8,
+   "black_spot_history": 12.2,
+   "trend": 100.0,
+   "emergency_access_gap": 37.8
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    33,
+    44,
+    75
+   ],
+   "accidents_2021_2022_2023": [
+    210,
+    236,
+    213
+   ],
+   "deaths_per_100_accidents_pooled": 23.07,
+   "rate_95_interval": [
+    19.54,
+    27.04
+   ],
+   "severity_vs_state": "below state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 0,
+    "fatalities_in_legacy_district_2011_13": 0,
+    "fatalities_used_for_score": 0,
+    "allocated_pro_rata": false,
+    "legacy_district": "The Nilgiris"
+   }
+  },
+  "explanation": "Ranked 36 of 37 (score 21.6; rank range across alternative weightings 34-37; Lower priority band, relative within Tamil Nadu). Main drivers: trend (percentile 100: deaths +127% from 2021 to 2023); emergency-care access gap (percentile 38: 2% of major-road length >10 km from a mapped hospital); black-spot history (percentile 12: 0 documented NH black spot(s) with 0 fatalities in 2011-13 in the legacy The Nilgiris district). Confidence: Medium (notes: small accident base (659 in 3 years)). This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "No district-specific intervention supported by current evidence",
+    "categories": [],
+    "evidence_level": "n/a",
+    "evidence": "No documented NH black spots in this district's records; severity is below state average beyond chance.",
+    "source": "-",
+    "confidence": "Medium",
+    "caveat": "Absence of evidence is not evidence of safety; statewide measures still apply."
+   }
+  ]
+ },
+ {
+  "district": "Tenkasi",
+  "dtcode": 733,
+  "priority_rank": 37,
+  "priority_score": 19.7,
+  "priority_band": "Lower",
+  "rank_range_across_weightings": [
+   35,
+   37
+  ],
+  "confidence": {
+   "level": "High",
+   "score": 0.9,
+   "notes": "black spots recorded under a district that was later split"
+  },
+  "dimension_percentiles": {
+   "fatality_burden": 16.2,
+   "severity_rate": 18.9,
+   "black_spot_history": 39.2,
+   "trend": 8.8,
+   "emergency_access_gap": 9.5
+  },
+  "evidence": {
+   "deaths_2021_2022_2023": [
+    237,
+    283,
+    252
+   ],
+   "accidents_2021_2022_2023": [
+    979,
+    1103,
+    1117
+   ],
+   "deaths_per_100_accidents_pooled": 24.13,
+   "rate_95_interval": [
+    22.46,
+    25.9
+   ],
+   "severity_vs_state": "below state average beyond chance",
+   "blackspots": {
+    "count_in_legacy_district": 5,
+    "fatalities_in_legacy_district_2011_13": 72,
+    "fatalities_used_for_score": 28,
+    "allocated_pro_rata": true,
+    "legacy_district": "Tirunelveli"
+   }
+  },
+  "explanation": "Ranked 37 of 37 (score 19.7; rank range across alternative weightings 35-37; Lower priority band, relative within Tamil Nadu). Main drivers: black-spot history (percentile 39: 5 documented NH black spot(s) with 72 fatalities in 2011-13 in the legacy Tirunelveli district; 28 allocated to this district pro rata to current deaths (assumption)); crash severity (percentile 19: 24.1 deaths per 100 accidents (state 27.6; below state average beyond chance)); fatality burden (percentile 16: 257 deaths per year on average (2021-23)). Confidence: High (notes: black spots recorded under a district that was later split). This is a relative priority ranking, not a prediction of crash probability.",
+  "recommendations": [
+   {
+    "intervention": "Road-safety audit and treatment of documented NH black spots",
+    "categories": [
+     "Detailed audit"
+    ],
+    "evidence_level": "Indicated",
+    "evidence": "5 MoRTH-listed spots in Tirunelveli (2011-13) with 72 fatalities; documented causes/treatments for 0 of them: none documented.",
+    "source": "MoRTH OM 08-Oct-2015 Annexure I; TN police list 2011",
+    "confidence": "Low",
+    "caveat": "Data are 13+ years old and have no coordinates; confirm each spot is still hazardous (e-DAR) before funding. Recorded under a district that was later split: exact current district unknown."
+   }
+  ]
+ }
+]

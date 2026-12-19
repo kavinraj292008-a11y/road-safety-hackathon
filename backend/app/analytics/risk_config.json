@@ -1,0 +1,61 @@
+{
+  "version": "0.1",
+  "purpose": "Relative priority ranking of Tamil Nadu map units for road-safety attention. NOT a crash probability and NOT statistically validated prediction.",
+  "normalisation": "percentile rank among the 37 map units, 0-100 (100 = highest of the 37); relative, not absolute, risk",
+  "dimensions": {
+    "fatality_burden": {"weight": 0.30, "label": "Fatality burden",
+      "formula": "mean annual road deaths 2021-2023 (comparable units)",
+      "why": "Official outcome data. Counts how many lives are lost, which is what limited resources are meant to reduce. No population or traffic data is available to convert it to a rate, so large districts rank high by design."},
+    "severity_rate": {"weight": 0.25, "label": "Crash severity",
+      "formula": "deaths per 100 accidents, pooled 2021-2023, with Poisson (Byar) 95% interval",
+      "why": "Official outcome data. Separates districts where crashes are unusually deadly from districts that simply have many crashes. Kept apart from burden because a high count is not the same as a high-risk place."},
+    "black_spot_history": {"weight": 0.20, "label": "Documented black-spot history",
+      "formula": "total fatalities at MoRTH-listed NH black spots 2011-2013 in the district (or its legacy parent district)",
+      "why": "Only place-specific hazard evidence available, but it is 13+ years old, has no coordinates, and uses old district boundaries, so it gets a lower weight and a confidence penalty. No listed spot is not evidence of safety."},
+    "trend": {"weight": 0.10, "label": "Trend",
+      "formula": "% change in deaths 2023 vs 2021 (comparable units)",
+      "why": "Direction of travel matters, but three years is short and some districts show reporting breaks, so it has the lowest weight and is dropped for units with a flagged break."},
+    "emergency_access_gap": {"weight": 0.15, "label": "Emergency-care access gap", "optional": true,
+      "formula": "% of major-road length (motorway/trunk/primary) farther than 10 km in a straight line from any mapped hospital",
+      "why": "Time to care affects survival after a crash. Built from OpenStreetMap, where only about 3% of hospitals carry an emergency tag, so it uses ALL mapped hospitals, is straight-line not travel time, and is dropped until the infrastructure indicators are generated."}
+  },
+  "confidence": {
+    "start": 1.0,
+    "penalties": {
+      "pooled_accidents_below_1500": 0.15,
+      "pooled_accidents_below_800": 0.30,
+      "reporting_break_flagged": 0.20,
+      "black_spot_attribution_ambiguous": 0.10,
+      "infrastructure_indicators_missing": 0.10
+    },
+    "levels": {"High": 0.80, "Medium": 0.60},
+    "note": "Penalty sizes are judgement calls, documented here and open to change; they are not statistically derived."
+  },
+  "reporting_break_rule": {"abs_yoy_accidents_pct_above": 30, "min_accidents": 200},
+  "severity_test": {"z": 1.96},
+  "bands": {"High": 12, "Medium": 25},
+  "legacy_district_groups": {
+    "Chengalpattu": "Kanchipuram", "Kallakurichi": "Villupuram", "Ranipet": "Vellore",
+    "Tirupathur": "Vellore", "Tenkasi": "Tirunelveli", "Nagapattinam (incl. Mayiladuthurai)": "Nagapattinam"
+  },
+  "ambiguous_legacy_parents": ["Kanchipuram", "Villupuram", "Vellore", "Tirunelveli"],
+  "rules_infra": {"access_gap_high_percentile": 75, "corridor_exposure_high_percentile": 75},
+  "sensitivity_scenarios": {
+    "equal_weights": {"fatality_burden": 1, "severity_rate": 1, "black_spot_history": 1, "trend": 1, "emergency_access_gap": 1},
+    "outcomes_only": {"fatality_burden": 1, "severity_rate": 1},
+    "burden_heavy": {"fatality_burden": 0.5, "severity_rate": 0.15, "black_spot_history": 0.15, "trend": 0.1, "emergency_access_gap": 0.1},
+    "severity_heavy": {"fatality_burden": 0.15, "severity_rate": 0.5, "black_spot_history": 0.15, "trend": 0.1, "emergency_access_gap": 0.1},
+    "without_black_spots": {"fatality_burden": 0.30, "severity_rate": 0.25, "trend": 0.10, "emergency_access_gap": 0.15},
+    "without_trend": {"fatality_burden": 0.30, "severity_rate": 0.25, "black_spot_history": 0.20, "emergency_access_gap": 0.15}
+  },
+  "intervention_taxonomy": {
+    "Signage and lighting": ["light", "dark", "caution board", "sign ?board", "flex board", "accident zone"],
+    "Speed management": ["speed", "fast driving"],
+    "Junction redesign": ["junction", "\\bjn\\b", "x road", "crossing", "signal", "u ?turn", "pirivu"],
+    "Road engineering": ["fly ?over", "over ?bridge", "subway", "median", "divider", "widen", "straighten", "curve", "alternative bye-?pass", "bus stop", "narrow"],
+    "Enforcement": ["drunken", "\\bdd\\b", "rash", "careless", "over ?taking", "traffic regulation", "traffic jams", "illegally"],
+    "Emergency care access": ["ambulance"],
+    "Driver fatigue prevention": ["fatigue", "drows", "sleep", "tired"],
+    "Heavy-vehicle safety training": ["heavy vehicle", "truck", "lorry", "hgv"]
+  }
+}
