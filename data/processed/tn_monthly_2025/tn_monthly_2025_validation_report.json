@@ -1,0 +1,212 @@
+{
+ "source": "TN Road Accident Analysis June 2025 (Provisional), Commissionerate of Transport & Road Safety",
+ "TableI_district_acc_deaths_H1_2025": {
+  "rows": 38,
+  "sum_of_rows": [
+   34611.0,
+   8652.0,
+   191.0,
+   48.0
+  ],
+  "total_row_in_report": [
+   34611.0,
+   8652.0,
+   191.0,
+   48.0
+  ],
+  "ok": true
+ },
+ "TableI_note": "The report's own heading says total accidents (31,611) but the TOTAL row and all other tables say 34,611: heading typo in the source.",
+ "Table3_monthly_accidents": {
+  "rows": 38,
+  "sum_of_rows": [
+   5767.0,
+   5646.0,
+   5958.0,
+   5689.0,
+   5617.0,
+   5519.0,
+   34611.0
+  ],
+  "total_row_in_report": [
+   5767.0,
+   5646.0,
+   5958.0,
+   5689.0,
+   5617.0,
+   5519.0,
+   34611.0
+  ],
+  "ok": true
+ },
+ "Table4_monthly_deaths": {
+  "rows": 38,
+  "sum_of_rows": [
+   1456.0,
+   1469.0,
+   1504.0,
+   1422.0,
+   1471.0,
+   1330.0,
+   8652.0
+  ],
+  "total_row_in_report": [
+   1456.0,
+   1469.0,
+   1504.0,
+   1422.0,
+   1471.0,
+   1330.0,
+   8652.0
+  ],
+  "ok": true
+ },
+ "Table5A_district_H1_2023_24_25": {
+  "rows": 38,
+  "sums": {
+   "accidents_jan_jun_2023": 33885.0,
+   "accidents_jan_jun_2024": 33974.0,
+   "accidents_jan_jun_2025": 34611.0,
+   "deaths_jan_jun_2023": 9545.0,
+   "deaths_jan_jun_2024": 9792.0,
+   "deaths_jan_jun_2025": 8652.0
+  },
+  "report_total_row": "accidents 33885 / 33974 / 34611; deaths 9545 / 9792 / 8652 (columns checked below)",
+  "ok": true
+ },
+ "Table2_injuries": {
+  "rows": 38,
+  "sum_of_rows": [
+   8449.0,
+   29192.0
+  ],
+  "total_row_in_report": [
+   8449.0,
+   29192.0
+  ],
+  "ok": true
+ },
+ "Table6_hotspots": {
+  "rows": 38,
+  "sum_of_rows": [
+   3980.0,
+   2185.0,
+   6165.0,
+   2093.0,
+   903679269.0
+  ],
+  "total_row_in_report": [
+   3980.0,
+   2185.0,
+   6165.0,
+   2093.0,
+   903679269.0
+  ],
+  "ok": true,
+  "internal_check_survey1_plus_survey2_equals_total": true
+ },
+ "Table14_helmet_deaths_by_district": {
+  "rows": 38,
+  "sum_of_rows": [
+   211.0,
+   224.0,
+   96.0,
+   77.0,
+   94.0,
+   101.0,
+   803.0
+  ],
+  "total_row_in_report": [
+   211.0,
+   224.0,
+   96.0,
+   77.0,
+   94.0,
+   101.0,
+   803.0
+  ],
+  "ok": true
+ },
+ "unmatched_district_names": [],
+ "state_vehicle_type_table": {
+  "rows": 7,
+  "sum_matches_total_row": {
+   "accidents_upto_jun_2024_p": true,
+   "accidents_upto_jun_2025_p": true,
+   "deaths_upto_jun_2024_p": true,
+   "deaths_upto_jun_2025_p": true
+  }
+ },
+ "state_road_type_table": {
+  "rows": 6,
+  "sum_matches_total_row": {
+   "accidents_upto_jun_2024_p": true,
+   "accidents_upto_jun_2025_p": true,
+   "deaths_upto_jun_2024_p": true,
+   "deaths_upto_jun_2025_p": true
+  }
+ },
+ "state_cause_table": {
+  "rows": 9,
+  "sum_matches_total_row": {
+   "fatal_accidents": true,
+   "persons_killed": true,
+   "grievous_accidents": true,
+   "persons_grievously_injured": true,
+   "minor_accidents": true,
+   "persons_minor_injured": true,
+   "non_injury_accidents": true,
+   "total_accidents": true
+  }
+ },
+ "state_licence_table": {
+  "rows": 9,
+  "rows_where_parts_do_not_equal_printed_total": {
+   "2020": 63
+  },
+  "note": "The PDF itself prints 108,257 for 2020 while its six parts add to 108,194 (difference 63): a source inconsistency, kept as published. Last row is Jan-Jun 2025 only."
+ },
+ "state_yearly_table": {
+  "rows": 13,
+  "years": [
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024(P)"
+  ],
+  "2021_2023_match_district_totals": {
+   "2021": true,
+   "2022": true,
+   "2023": true
+  },
+  "note": "2024 is provisional (P)"
+ },
+ "state_two_wheeler_helmet_table": {
+  "rows": 12,
+  "month_sums_match_total_row": {
+   "tw_deaths_2023": true,
+   "tw_deaths_2024_p": true,
+   "tw_deaths_2025_p": true,
+   "helmet_deaths_2023": true,
+   "helmet_deaths_2024_p": true,
+   "helmet_deaths_2025_p": true
+  }
+ },
+ "state_tables_written": {
+  "vehicle_type": 8,
+  "road_type": 7,
+  "cause": 10,
+  "licence": 9,
+  "yearly": 13,
+  "two_wheeler": 13
+ }
+}

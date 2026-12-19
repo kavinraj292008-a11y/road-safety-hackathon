@@ -1,0 +1,39 @@
+district_in_report,accidents_jan_jun_2025,deaths_jan_jun_2025,accidents_per_day,deaths_per_day,district,map_unit,grievous_injured,minor_injured
+COIMBATORE,1810.0,485.0,10.0,3.0,Coimbatore,Coimbatore,787.0,957.0
+TIRUPPUR,1580.0,417.0,9.0,2.0,Tiruppur,Tiruppur,502.0,1025.0
+MADURAI,1195.0,403.0,7.0,2.0,Madurai,Madurai,165.0,852.0
+SALEM,1646.0,399.0,9.0,2.0,Salem,Salem,388.0,1174.0
+CHENGALPATTU,1856.0,397.0,10.0,2.0,Chengalpattu,Chengalpattu,882.0,1179.0
+TIRUCHIRAPALLI,1182.0,386.0,7.0,2.0,Tiruchirappalli,Tiruchirappalli,68.0,1349.0
+TIRUVANNAMALAI,1131.0,362.0,6.0,2.0,Tiruvannamalai,Tiruvannamalai,189.0,957.0
+DINDIGUL,1197.0,341.0,7.0,2.0,Dindigul,Dindigul,163.0,1177.0
+ERODE,1219.0,301.0,7.0,2.0,Erode,Erode,553.0,744.0
+THIRUVALLUR,1298.0,297.0,7.0,2.0,Thiruvallur,Thiruvallur,356.0,1017.0
+CUDDALORE,1667.0,283.0,9.0,2.0,Cuddalore,Cuddalore,282.0,1816.0
+THANJAVUR,1176.0,277.0,6.0,2.0,Thanjavur,Thanjavur,147.0,1127.0
+VILLUPURAM,1531.0,271.0,8.0,1.0,Villupuram,Villupuram,330.0,1469.0
+NAMAKKAL,1087.0,264.0,6.0,1.0,Namakkal,Namakkal,375.0,741.0
+KRISHNAGIRI,1006.0,259.0,6.0,1.0,Krishnagiri,Krishnagiri,95.0,929.0
+VIRUDHUNAGAR,788.0,250.0,4.0,1.0,Virudhunagar,Virudhunagar,228.0,588.0
+THOOTHUKUDI,744.0,241.0,4.0,1.0,Tuticorin,Tuticorin,42.0,798.0
+CHENNAI CITY,2016.0,231.0,11.0,1.0,Chennai,Chennai,1062.0,1100.0
+SIVAGANGAI,625.0,225.0,3.0,1.0,Sivaganga,Sivaganga,51.0,606.0
+KARUR,605.0,202.0,3.0,1.0,Karur,Karur,121.0,563.0
+VELLORE,604.0,188.0,3.0,1.0,Vellore,Vellore,84.0,561.0
+DHARMAPURI,780.0,182.0,4.0,1.0,Dharmapuri,Dharmapuri,179.0,802.0
+THENI,624.0,182.0,3.0,1.0,Theni,Theni,84.0,701.0
+TIRUNELVELI,721.0,180.0,4.0,1.0,Tirunelveli,Tirunelveli,142.0,618.0
+PUDUKKOTTAI,792.0,179.0,4.0,1.0,Pudukkottai,Pudukkottai,101.0,717.0
+RAMANATHAPURAM,571.0,161.0,3.0,1.0,Ramanathapuram,Ramanathapuram,77.0,632.0
+KANCHEEPURAM,643.0,158.0,4.0,1.0,Kanchipuram,Kanchipuram,211.0,546.0
+RANIPET,507.0,152.0,3.0,1.0,Ranipet,Ranipet,124.0,480.0
+KALLAKURICHI,687.0,146.0,4.0,1.0,Kallakurichi,Kallakurichi,39.0,659.0
+KANNIYAKUMARI,674.0,131.0,4.0,1.0,Kanniyakumari,Kanniyakumari,255.0,448.0
+THIRUVARUR,421.0,125.0,2.0,1.0,Thiruvarur,Thiruvarur,52.0,353.0
+TENKASI,520.0,119.0,3.0,1.0,Tenkasi,Tenkasi,42.0,641.0
+ARIYALUR,302.0,107.0,2.0,1.0,Ariyalur,Ariyalur,57.0,307.0
+TIRUPATHUR,377.0,102.0,2.0,1.0,Tirupathur,Tirupathur,38.0,435.0
+PERAMBALUR,296.0,95.0,2.0,1.0,Perambalur,Perambalur,28.0,366.0
+NAGAPATTINAM,272.0,73.0,2.0,0.0,Nagapattinam,Nagapattinam (incl. Mayiladuthurai),78.0,165.0
+MYYILADUTHURAI,333.0,57.0,2.0,0.0,Mayiladuthurai,Nagapattinam (incl. Mayiladuthurai),,
+THE NILGIRIS,128.0,24.0,1.0,0.0,The Nilgiris,The Nilgiris,69.0,176.0

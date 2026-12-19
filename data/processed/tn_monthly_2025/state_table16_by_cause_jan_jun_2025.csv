@@ -1,0 +1,11 @@
+cause,fatal_accidents,persons_killed,grievous_accidents,persons_grievously_injured,minor_accidents,persons_minor_injured,non_injury_accidents,total_accidents
+Pedestrian,189.0,190.0,301.0,333.0,324.0,361.0,2.0,816.0
+Cyclist,14.0,14.0,23.0,25.0,30.0,40.0,1.0,68.0
+Driver,7894.0,8221.0,7261.0,7939.0,17419.0,28186.0,435.0,33009.0
+Passenger,19.0,19.0,13.0,16.0,37.0,60.0,0.0,69.0
+Animal,94.0,94.0,43.0,48.0,113.0,194.0,1.0,251.0
+Bad Road,9.0,16.0,18.0,21.0,9.0,20.0,1.0,37.0
+Mechanical Defect,19.0,20.0,16.0,18.0,21.0,63.0,3.0,59.0
+Bad Weather,4.0,4.0,2.0,2.0,5.0,7.0,1.0,12.0
+Others,71.0,74.0,44.0,47.0,166.0,261.0,9.0,290.0
+Total,8313.0,8652.0,7721.0,8449.0,18124.0,29192.0,453.0,34611.0

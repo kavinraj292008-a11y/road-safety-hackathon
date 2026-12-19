@@ -15,7 +15,12 @@ hv = pd.read_csv(P/"heavy_vehicles/tn_heavy_vehicle_indicators.csv"); vt = pd.re
 def h(ind, geo="Tamil Nadu"): return float(hv[(hv.year == 2025) & (hv.geography == geo) & (hv.indicator == ind)].share_of_all_deaths_pct.iloc[0])
 ctx = {"truck_pct": h("deaths_where_truck_lorry_was_impacting_vehicle"), "bus_pct": h("deaths_where_bus_was_impacting_vehicle")}
 
-t = E.district_table(acc, spots, infra, cfg)
+tm = P/"tn_monthly_2025"
+recent = pd.read_csv(tm/"district_H1_2023_2024_2025.csv").groupby("map_unit")[["deaths_jan_jun_2023","deaths_jan_jun_2024","deaths_jan_jun_2025"]].sum()
+hot = pd.read_csv(tm/"district_hotspots_rsf_2023.csv").groupby("map_unit")[["hotspots_total","hotspots_funded_by_RSF","rsf_amount_rs"]].sum()
+hel = pd.read_csv(tm/"district_helmet_nonwearing_deaths_jan_jun_2025.csv").groupby("map_unit").total_jan_jun_2025.sum()
+state_helmet = float(hel.sum() / recent.deaths_jan_jun_2025.sum()); ctx["hotspot_funded_pct"] = float(hot.hotspots_funded_by_RSF.sum() / hot.hotspots_total.sum() * 100)
+t = E.district_table(acc, spots, infra, cfg, recent, hot, hel)
 sc = E.dimension_scores(t); w = {k: v["weight"] for k, v in cfg["dimensions"].items()}
 t["priority_score"], avail = E.composite(sc, w); t = t.join(sc.add_suffix("_pctl"))
 t["dimensions_used"] = avail.apply(lambda r: ", ".join(k for k, v in r.items() if v), axis=1)
@@ -24,12 +29,12 @@ t["priority_band"] = np.where(t.priority_rank <= cfg["bands"]["High"], "High", n
 t = t.join(E.confidence(t, cfg, infra is not None))
 sens, rmin, rmax = E.sensitivity(sc, cfg); t["rank_min"], t["rank_max"] = rmin, rmax
 spotD = E.spot_table(spots, police, extra, cfg)
-hi_a = t.access_gap_pct.quantile(cfg["rules_infra"]["access_gap_high_percentile"]/100) if infra is not None else np.nan
+hi_a = np.nan   # access rule now uses a fixed threshold (config rules_infra.access_gap_min_pct)
 hi_c = t.major_road_km_per_100km2.quantile(cfg["rules_infra"]["corridor_exposure_high_percentile"]/100) if infra is not None else np.nan
 t = t.sort_values("priority_rank"); expl = []
 for d, r in t.iterrows():
     r = r.copy(); r.name = d
-    acts = E.recommend_district(r, spotD, ctx, cfg, infra is not None, hi_a, hi_c, extra)
+    acts = E.recommend_district(r, spotD, ctx, cfg, infra is not None, hi_a, hi_c, extra, state_helmet)
     expl.append({"district": d, "dtcode": None if pd.isna(r.dtcode) else int(r.dtcode), "priority_rank": int(r.priority_rank), "priority_score": round(r.priority_score, 1), "priority_band": r.priority_band,
                  "rank_range_across_weightings": [int(r.rank_min), int(r.rank_max)], "confidence": {"level": r.confidence_level, "score": r.confidence_score, "notes": r.confidence_notes},
                  "dimension_percentiles": {k: (None if pd.isna(r[k+"_pctl"]) else round(r[k+"_pctl"], 1)) for k in cfg["dimensions"]},
@@ -39,8 +44,8 @@ for d, r in t.iterrows():
                  "explanation": E.explain(r, acts, int(r.priority_rank), len(t)), "recommendations": acts})
 json.dump(expl, open(OUT/"district_explanations.json", "w"), indent=1, default=str)
 cols = ["priority_rank","priority_score","priority_band","rank_min","rank_max","confidence_level","confidence_score","dimensions_used","mean_annual_deaths","accidents_pooled","deaths_pooled","rate_per_100","rate_ci_low","rate_ci_high",
-        "severity_vs_state","trend_pct_deaths_2021_2023","reporting_break_years","blackspot_count","blackspot_fatalities_group","blackspot_fatalities_2011_13","blackspot_allocated","blackspot_attribution_ambiguous","legacy_group","access_gap_pct","major_road_km_per_100km2",
-        "fatality_burden_pctl","severity_rate_pctl","black_spot_history_pctl","trend_pctl","emergency_access_gap_pctl","confidence_notes"]
+        "severity_vs_state","trend_recent_pct","trend_pct_deaths_2021_2023","reporting_break_years","blackspot_count","blackspot_fatalities_group","blackspot_fatalities_2011_13","blackspot_allocated","blackspot_attribution_ambiguous","hotspots_total","hotspots_funded","helmet_deaths_h1_2025","helmet_share_pct","legacy_group","access_gap_pct","major_road_km_per_100km2",
+        "fatality_burden_pctl","severity_rate_pctl","hazard_locations_pctl","trend_pctl","emergency_access_gap_pctl","confidence_notes"]
 t[cols].round(2).to_csv(OUT/"district_priority.csv"); spotD.to_csv(OUT/"blackspot_priority.csv", index=False)
 b = vt[(vt.year == 2023)].set_index("vehicle_type")
 prog = [{"programme": "Protect pedestrians, cyclists and two-wheeler riders on routes shared with trucks and buses", "scope": "Statewide (no district-level heavy-vehicle data)", "evidence_level": "Documented",

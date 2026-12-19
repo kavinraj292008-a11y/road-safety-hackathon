@@ -1,61 +1,197 @@
 {
-  "version": "0.1",
+  "version": "0.2",
   "purpose": "Relative priority ranking of Tamil Nadu map units for road-safety attention. NOT a crash probability and NOT statistically validated prediction.",
   "normalisation": "percentile rank among the 37 map units, 0-100 (100 = highest of the 37); relative, not absolute, risk",
   "dimensions": {
-    "fatality_burden": {"weight": 0.30, "label": "Fatality burden",
+    "fatality_burden": {
+      "weight": 0.3,
+      "label": "Fatality burden",
       "formula": "mean annual road deaths 2021-2023 (comparable units)",
-      "why": "Official outcome data. Counts how many lives are lost, which is what limited resources are meant to reduce. No population or traffic data is available to convert it to a rate, so large districts rank high by design."},
-    "severity_rate": {"weight": 0.25, "label": "Crash severity",
+      "why": "Official outcome data. Counts how many lives are lost, which is what limited resources are meant to reduce. No population or traffic data is available to convert it to a rate, so large districts rank high by design."
+    },
+    "severity_rate": {
+      "weight": 0.3,
+      "label": "Crash severity",
       "formula": "deaths per 100 accidents, pooled 2021-2023, with Poisson (Byar) 95% interval",
-      "why": "Official outcome data. Separates districts where crashes are unusually deadly from districts that simply have many crashes. Kept apart from burden because a high count is not the same as a high-risk place."},
-    "black_spot_history": {"weight": 0.20, "label": "Documented black-spot history",
-      "formula": "total fatalities at MoRTH-listed NH black spots 2011-2013 in the district (or its legacy parent district)",
-      "why": "Only place-specific hazard evidence available, but it is 13+ years old, has no coordinates, and uses old district boundaries, so it gets a lower weight and a confidence penalty. No listed spot is not evidence of safety."},
-    "trend": {"weight": 0.10, "label": "Trend",
-      "formula": "% change in deaths 2023 vs 2021 (comparable units)",
-      "why": "Direction of travel matters, but three years is short and some districts show reporting breaks, so it has the lowest weight and is dropped for units with a flagged break."},
-    "emergency_access_gap": {"weight": 0.15, "label": "Emergency-care access gap", "optional": true,
+      "why": "Official outcome data. Separates districts where crashes are unusually deadly from districts that simply have many crashes. Kept apart from burden because a high count is not the same as a high-risk place."
+    },
+    "hazard_locations": {
+      "weight": 0.2,
+      "label": "Documented hazard locations",
+      "formula": "average of two percentiles: (a) fatalities at MoRTH-listed NH black spots 2011-13 (shared pro rata within split districts) and (b) hotspots identified in the 2023 field surveys",
+      "why": "Only place-based hazard evidence available. (a) is 13+ years old with no coordinates; (b) is recent but its selection criteria are not stated and counts partly reflect survey effort, and larger districts have more roads. Averaging the two limits the weakness of each. No listed location is not evidence of safety."
+    },
+    "trend": {
+      "weight": 0.15,
+      "label": "Recent trend",
+      "formula": "% change in deaths, Jan-Jun 2025 vs Jan-Jun 2023 (provisional 2025)",
+      "why": "Direction of travel. Uses the same six months in each year, so no seasonal bias, and avoids the unexplained 2021-22 reporting jumps, so it is valid for all 37 units. Weight rose from 0.10 because of that, but stays modest because 2025 is provisional and half-year."
+    },
+    "emergency_access_gap": {
+      "weight": 0.05,
+      "label": "Emergency-care access gap",
+      "optional": true,
       "formula": "% of major-road length (motorway/trunk/primary) farther than 10 km in a straight line from any mapped hospital",
-      "why": "Time to care affects survival after a crash. Built from OpenStreetMap, where only about 3% of hospitals carry an emergency tag, so it uses ALL mapped hospitals, is straight-line not travel time, and is dropped until the infrastructure indicators are generated."}
+      "why": "Straight-line distance to ANY mapped hospital. Real data show tiny variation (0-16.5% of major road beyond 10 km; nothing beyond 20 km) and percentile scoring exaggerates it, so the weight is cut to 0.05. OSM emergency tags are about 3% complete, so trauma capability is unknown."
+    }
   },
   "confidence": {
     "start": 1.0,
     "penalties": {
       "pooled_accidents_below_1500": 0.15,
-      "pooled_accidents_below_800": 0.30,
-      "reporting_break_flagged": 0.20,
-      "black_spot_attribution_ambiguous": 0.10,
-      "infrastructure_indicators_missing": 0.10
+      "pooled_accidents_below_800": 0.3,
+      "reporting_break_flagged": 0.2,
+      "black_spot_attribution_ambiguous": 0.1,
+      "infrastructure_indicators_missing": 0.1
     },
-    "levels": {"High": 0.80, "Medium": 0.60},
-    "note": "Penalty sizes are judgement calls, documented here and open to change; they are not statistically derived."
+    "levels": {
+      "High": 0.8,
+      "Medium": 0.6
+    },
+    "note": "Penalty sizes are judgement calls, documented here and open to change; they are not statistically derived.",
+    "penalties_note": "The reporting-break flag now only affects confidence (2021-22 figures feed burden and severity); trend no longer uses those years."
   },
-  "reporting_break_rule": {"abs_yoy_accidents_pct_above": 30, "min_accidents": 200},
-  "severity_test": {"z": 1.96},
-  "bands": {"High": 12, "Medium": 25},
+  "reporting_break_rule": {
+    "abs_yoy_accidents_pct_above": 30,
+    "min_accidents": 200
+  },
+  "severity_test": {
+    "z": 1.96
+  },
+  "bands": {
+    "High": 12,
+    "Medium": 25
+  },
   "legacy_district_groups": {
-    "Chengalpattu": "Kanchipuram", "Kallakurichi": "Villupuram", "Ranipet": "Vellore",
-    "Tirupathur": "Vellore", "Tenkasi": "Tirunelveli", "Nagapattinam (incl. Mayiladuthurai)": "Nagapattinam"
+    "Chengalpattu": "Kanchipuram",
+    "Kallakurichi": "Villupuram",
+    "Ranipet": "Vellore",
+    "Tirupathur": "Vellore",
+    "Tenkasi": "Tirunelveli",
+    "Nagapattinam (incl. Mayiladuthurai)": "Nagapattinam"
   },
-  "ambiguous_legacy_parents": ["Kanchipuram", "Villupuram", "Vellore", "Tirunelveli"],
-  "rules_infra": {"access_gap_high_percentile": 75, "corridor_exposure_high_percentile": 75},
+  "ambiguous_legacy_parents": [
+    "Kanchipuram",
+    "Villupuram",
+    "Vellore",
+    "Tirunelveli"
+  ],
+  "rules_infra": {
+    "corridor_exposure_high_percentile": 75,
+    "access_gap_min_pct": 10
+  },
   "sensitivity_scenarios": {
-    "equal_weights": {"fatality_burden": 1, "severity_rate": 1, "black_spot_history": 1, "trend": 1, "emergency_access_gap": 1},
-    "outcomes_only": {"fatality_burden": 1, "severity_rate": 1},
-    "burden_heavy": {"fatality_burden": 0.5, "severity_rate": 0.15, "black_spot_history": 0.15, "trend": 0.1, "emergency_access_gap": 0.1},
-    "severity_heavy": {"fatality_burden": 0.15, "severity_rate": 0.5, "black_spot_history": 0.15, "trend": 0.1, "emergency_access_gap": 0.1},
-    "without_black_spots": {"fatality_burden": 0.30, "severity_rate": 0.25, "trend": 0.10, "emergency_access_gap": 0.15},
-    "without_trend": {"fatality_burden": 0.30, "severity_rate": 0.25, "black_spot_history": 0.20, "emergency_access_gap": 0.15}
+    "equal_weights": {
+      "fatality_burden": 1,
+      "severity_rate": 1,
+      "hazard_locations": 1,
+      "trend": 1,
+      "emergency_access_gap": 1
+    },
+    "outcomes_only": {
+      "fatality_burden": 1,
+      "severity_rate": 1
+    },
+    "burden_heavy": {
+      "fatality_burden": 0.5,
+      "severity_rate": 0.15,
+      "hazard_locations": 0.15,
+      "trend": 0.15,
+      "emergency_access_gap": 0.05
+    },
+    "severity_heavy": {
+      "fatality_burden": 0.15,
+      "severity_rate": 0.5,
+      "hazard_locations": 0.15,
+      "trend": 0.15,
+      "emergency_access_gap": 0.05
+    },
+    "without_hazard_locations": {
+      "fatality_burden": 0.3,
+      "severity_rate": 0.3,
+      "trend": 0.15,
+      "emergency_access_gap": 0.05
+    },
+    "without_trend": {
+      "fatality_burden": 0.3,
+      "severity_rate": 0.3,
+      "hazard_locations": 0.2,
+      "emergency_access_gap": 0.05
+    },
+    "access_as_v0_1": {
+      "fatality_burden": 0.3,
+      "severity_rate": 0.25,
+      "hazard_locations": 0.2,
+      "trend": 0.1,
+      "emergency_access_gap": 0.15
+    }
   },
   "intervention_taxonomy": {
-    "Signage and lighting": ["light", "dark", "caution board", "sign ?board", "flex board", "accident zone"],
-    "Speed management": ["speed", "fast driving"],
-    "Junction redesign": ["junction", "\\bjn\\b", "x road", "crossing", "signal", "u ?turn", "pirivu"],
-    "Road engineering": ["fly ?over", "over ?bridge", "subway", "median", "divider", "widen", "straighten", "curve", "alternative bye-?pass", "bus stop", "narrow"],
-    "Enforcement": ["drunken", "\\bdd\\b", "rash", "careless", "over ?taking", "traffic regulation", "traffic jams", "illegally"],
-    "Emergency care access": ["ambulance"],
-    "Driver fatigue prevention": ["fatigue", "drows", "sleep", "tired"],
-    "Heavy-vehicle safety training": ["heavy vehicle", "truck", "lorry", "hgv"]
+    "Signage and lighting": [
+      "light",
+      "dark",
+      "caution board",
+      "sign ?board",
+      "flex board",
+      "accident zone"
+    ],
+    "Speed management": [
+      "speed",
+      "fast driving"
+    ],
+    "Junction redesign": [
+      "junction",
+      "\\bjn\\b",
+      "x road",
+      "crossing",
+      "signal",
+      "u ?turn",
+      "pirivu"
+    ],
+    "Road engineering": [
+      "fly ?over",
+      "over ?bridge",
+      "subway",
+      "median",
+      "divider",
+      "widen",
+      "straighten",
+      "curve",
+      "alternative bye-?pass",
+      "bus stop",
+      "narrow"
+    ],
+    "Enforcement": [
+      "drunken",
+      "\\bdd\\b",
+      "rash",
+      "careless",
+      "over ?taking",
+      "traffic regulation",
+      "traffic jams",
+      "illegally"
+    ],
+    "Emergency care access": [
+      "ambulance"
+    ],
+    "Driver fatigue prevention": [
+      "fatigue",
+      "drows",
+      "sleep",
+      "tired"
+    ],
+    "Heavy-vehicle safety training": [
+      "heavy vehicle",
+      "truck",
+      "lorry",
+      "hgv"
+    ]
+  },
+  "rules_hotspots": {
+    "min_unfunded": 50,
+    "max_funded_pct": 25
+  },
+  "rules_helmet": {
+    "z": 1.96
   }
 }
