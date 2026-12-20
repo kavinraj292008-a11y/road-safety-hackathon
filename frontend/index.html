@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoadRisk AI | Tamil Nadu road-safety decision support</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-slate-50 text-slate-800">
+<header class="bg-white border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-2">
+    <div>
+      <h1 class="text-xl font-semibold tracking-tight">RoadRisk AI</h1>
+      <p class="text-sm text-slate-500">Explainable, risk-based intervention prioritisation for heavy-vehicle road safety in Tamil Nadu</p>
+    </div>
+    <span class="chip">Prototype &middot; relative ranking, not a crash prediction</span>
+  </div>
+  <nav id="nav" class="max-w-7xl mx-auto px-4 flex flex-wrap gap-x-1 text-sm"></nav>
+</header>
+<main id="view" class="max-w-7xl mx-auto px-4 py-6"><p class="text-slate-500">Loading&hellip;</p></main>
+<footer class="max-w-7xl mx-auto px-4 pb-8 text-xs text-slate-500">
+  <p>Data: official reports (MoRTH, Tamil Nadu Commissionerate of Transport and Road Safety), Survey of India boundaries, and OpenStreetMap contributors (ODbL). 2024 and 2025 figures are provisional. No simulated data is used. See Data Sources and Methodology.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
