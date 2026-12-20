@@ -74,5 +74,14 @@ See the dashboard's Data Sources and Methodology page and `docs/methodology.md`.
 ## Not implemented (future work)
 PostGIS database with spatial queries (the prototype reads processed files); React/TypeScript frontend; road-segment scoring (needs coordinates and traffic counts); a validated predictive model; IIT Madras CoERS reports, highway AADT and district-level heavy-vehicle records (to be requested from the official sources).
 
+## TEAM MEMBERS
+KAVIN RAJ A
+DISVAN S
+KARUNYA PRIYA NS
+THARNIKA N
+
+## DEMO VIDEO LINK
+'https://drive.google.com/file/d/1ficE-3fgCJ_eQTKR6v2bsCxw1cN0SJWa/view?usp=drive_link'
+
 ## Attribution
 Contains data (c) OpenStreetMap contributors, ODbL 1.0. District boundaries: Survey of India. Statistics: MoRTH and the Commissionerate of Transport and Road Safety, Tamil Nadu.
