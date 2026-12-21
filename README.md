@@ -24,6 +24,9 @@ Run the tests with `python -m pytest backend/tests -q`.
 
 Optional map layers (hospitals, fuel stations, rest areas, major roads) need the processed OSM files and one extra step: `python scripts/build_web_layers.py`.
 
+## Live Link
+https://road-safety-hackathon-swart.vercel.app/
+
 ## Architecture
 ```
 data/raw (never modified) --> scripts/ (reproducible processing) --> data/processed (CSV/JSON/GeoJSON)
