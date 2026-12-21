@@ -1,0 +1,9 @@
+# Runtime-only dependencies for Render deployment
+# (Excludes PDF extraction and test tools used only in local pipelines.)
+fastapi>=0.110,<1.0
+uvicorn[standard]>=0.29,<1.0
+pandas>=2.0,<3.0
+numpy>=1.26,<3.0
+geopandas>=1.0,<2.0
+shapely>=2.0,<3.0
+pyogrio>=0.7,<1.0

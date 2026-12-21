@@ -1,0 +1,19 @@
+# Render Blueprint for RoadRisk AI FastAPI Backend
+# Docs: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: roadrisk-ai-api
+    runtime: python
+    plan: free
+    buildCommand: pip install --upgrade pip && pip install -r requirements-render.txt
+    startCommand: uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      # Optional: set to your Vercel frontend URL (comma-separated for multiple)
+      # e.g. https://roadrisk-ai.vercel.app
+      # Not strictly required if Vercel proxies /api/* via vercel.json rewrites.
+      - key: CORS_ORIGINS
+        sync: false

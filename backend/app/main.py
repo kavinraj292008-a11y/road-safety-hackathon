@@ -1,8 +1,9 @@
 """RoadRisk AI - FastAPI backend. Serves processed, validated data and the explainable engine's outputs. Read-only."""
-import json, pathlib
+import json, os, pathlib
 from typing import Optional, List
 import numpy as np, pandas as pd
 from fastapi import FastAPI, HTTPException, Query
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from . import data as D
@@ -11,6 +12,17 @@ from .schemas import Health, DistrictList, DistrictDetail, Paged
 app = FastAPI(title="RoadRisk AI API", version="0.2",
               description="Explainable risk-based intervention prioritisation for heavy-vehicle road safety in Tamil Nadu. "
                           "A relative priority ranking built from official, validated data; not a crash-probability model.")
+
+# Allow cross-origin calls when frontend is deployed separately (e.g. Vercel -> Render).
+_cors_raw = os.getenv("CORS_ORIGINS", "http://localhost:3000,http://localhost:8000,http://127.0.0.1:8000")
+_cors_origins = [o.strip() for o in _cors_raw.split(",") if o.strip()]
+if _cors_origins:
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=_cors_origins,
+        allow_methods=["GET", "OPTIONS"],
+        allow_headers=["*"],
+    )
 J = lambda x: JSONResponse(D.clean(x))
 def page(df, limit, offset): return {"total": int(len(df)), "limit": limit, "offset": offset, "items": D.records(df.iloc[offset: offset + limit])}
 
