@@ -84,7 +84,7 @@ PostGIS database with spatial queries (the prototype reads processed files); Rea
 4. THARNIKA N
 
 ## DEMO VIDEO LINK
-'https://drive.google.com/file/d/1ficE-3fgCJ_eQTKR6v2bsCxw1cN0SJWa/view?usp=drive_link'
+https://drive.google.com/file/d/1ficE-3fgCJ_eQTKR6v2bsCxw1cN0SJWa/view?usp=drive_link
 
 ## Attribution
 Contains data (c) OpenStreetMap contributors, ODbL 1.0. District boundaries: Survey of India. Statistics: MoRTH and the Commissionerate of Transport and Road Safety, Tamil Nadu.
